@@ -2,9 +2,13 @@
 
 Générateur de menus et de listes de courses pour le foyer, façon Jow.
 
-- **Menu** : tire au sort N recettes, ajuste le nombre de personnes, change ou retire une recette.
-- **Liste** : ingrédients additionnés, adaptés aux portions, triés par rayon ; « J'ai » pour ce qui est déjà au placard ; ajout d'articles libres.
-- **Ajout de recettes sur le téléphone** : photo ou PDF (exports WeChef notamment), texte collé (légende Instagram…) ou saisie dans un formulaire ; enregistrées sur l'appareil, exportables en JSON.
+- **Menu** : tirage au hasard (1 à 14 recettes) parmi les recettes filtrées, sans doublon ; 🔄 changer, ✕ retirer, « ＋1 recette », « Choisir… » ; portions par recette ; date du tirage.
+- **Filtres** : temps (≤ 35 min), viande, féculent, saison, légume, recherche libre. Viande, féculent et légumes sont déduits des ingrédients ; la saison se règle dans la fiche (aucune = toute l'année). Les desserts ne sont tirés que si le filtre « Dessert » est choisi.
+- **Varier les repas** (activé par défaut) : au plus 1 soupe, 2 fois le même féculent, 2 fois le même légume (tomate et carotte exclues), même viande et minimum de recettes rapides réglables.
+- **Partager le tirage** : lien (menu de partage du téléphone) qui transmet les recettes, les portions et la date ; ouvert sur un autre téléphone, il propose de remplacer le menu.
+- **Fiche recette** : quantités pour le nombre de personnes choisi, étapes à cocher, statut « En cours » / « Réalisée ».
+- **Liste** : ingrédients additionnés, triés par rayon, à cocher ; « J'ai » ; rubrique « Placard (à vérifier) » pour sel, huile, épices (option « Inclure le placard ») ; articles libres ; copier, imprimer, envoyer vers Google Keep (menu de partage, un article par ligne).
+- **Ajout de recettes** : photo ou PDF (exports WeChef notamment), texte collé (légende Instagram…) ou formulaire ; enregistrées sur GitHub avec une clé d'accès, sinon sur le téléphone.
 - **Recherche par ingrédients** : les recettes qui utilisent le plus ce que tu as remontent en tête.
 
 En ligne : https://lemoa869121.github.io/Courses/
@@ -15,6 +19,7 @@ En ligne : https://lemoa869121.github.io/Courses/
 |---|---|
 | `recipes.json` | Le carnet de recettes commun (mis à jour par Claude) |
 | `github.js` | Enregistrement des recettes dans le dépôt (API GitHub) |
+| `menu-logic.js` | Étiquettes déduites des ingrédients, filtres, tirage varié |
 | `pdfimport.js` | Lecture des recettes depuis un PDF |
 | `lib/` | pdf.js (Mozilla, licence Apache 2.0) |
 | `index.html`, `app.js`, `style.css` | L'appli |

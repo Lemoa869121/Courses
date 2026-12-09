@@ -103,3 +103,15 @@ nav.tabs .badge{position:absolute;top:2px;left:calc(50% + 6px);background:var(--
 label.btn{cursor:pointer;user-select:none}
 .ing{grid-template-columns:1fr 72px 82px 28px}
 .ing .ing-qty,.ing .ing-unit{padding:10px 6px}
+
+details>summary::-webkit-details-marker{display:none}
+details[open]>summary{margin-bottom:6px}
+@media print{
+  body{padding:0;background:#fff;color:#000}
+  nav.tabs,#banner,.no-print,.btn,.have,.chk,#extra-form,.toast,.sheet,.sheet-bg,header.top button{display:none!important}
+  .view{display:none!important}#v-list{display:block!important}
+  .card{box-shadow:none;border:1px solid #ccc}
+  .progress{display:none}
+  .item.done .name{text-decoration:none;color:#000}
+  .aisle{break-inside:avoid}
+}
