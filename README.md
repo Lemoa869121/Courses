@@ -17,7 +17,7 @@ En ligne : https://lemoa869121.github.io/Courses/
 
 | Fichier | Rôle |
 |---|---|
-| `recipes.json` | Le carnet de recettes commun (mis à jour par Claude) |
+| `recipes.json` | Le carnet de recettes commun (dont 89 recettes HelloFresh reprises de recettes-au-hasard, identifiants `hf-…`) |
 | `github.js` | Enregistrement des recettes dans le dépôt (API GitHub) |
 | `menu-logic.js` | Étiquettes déduites des ingrédients, filtres, tirage varié |
 | `pdfimport.js` | Lecture des recettes depuis un PDF |

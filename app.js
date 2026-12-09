@@ -3,9 +3,9 @@ import { tagsOf, matchesFilters, filterOptions, drawRecipes, SEASONS } from "./m
 import { extractItems, parseRecipeItems, parseRecipeText, itemsToText, cleanPastedText } from "./pdfimport.js";
 
 /* ============ Constantes ============ */
-const UNITS = ["","g","kg","ml","cl","l","pièce","c. à s.","c. à c.","pincée","gousse","tranche","botte","sachet","boîte","pot","paquet"];
+const UNITS = ["","g","kg","ml","cl","l","pièce","c. à s.","c. à c.","pincée","gousse","tranche","botte","sachet","boîte","pot","paquet","barquette","filet","cm"];
 const CATS = ["Viande","Poisson","Végé","Pâtes & riz","Soupe","Salade","Dessert","Autre"];
-const AISLES = ["Fruits & légumes","Boucherie & poisson","Crèmerie & œufs","Boulangerie","Épicerie salée","Épicerie sucrée","Condiments & épices","Surgelés","Boissons","Hygiène & maison","Autres"];
+const AISLES = ["Fruits & légumes","Boucherie & poisson","Crèmerie & œufs","Frais (traiteur)","Boulangerie","Épicerie salée","Épicerie sucrée","Condiments & épices","Surgelés","Boissons","Hygiène & maison","Autres"];
 const KW = [
  ["Fruits & légumes","tomate carotte oignon échalote ail poireau courgette aubergine poivron salade laitue épinard chou brocoli champignon pomme poire banane citron orange fraise framboise avocat concombre radis patate navet céleri fenouil haricot persil coriandre basilic menthe ciboulette thym romarin gingembre potiron butternut courge mangue ananas kiwi raisin abricot pêche cerise betterave endive asperge artichaut"],
  ["Boucherie & poisson","poulet boeuf veau porc agneau dinde canard steak viande saucisse lardon jambon bacon chorizo merguez poisson saumon cabillaud thon crevette moule colin truite sardine escalope magret"],
@@ -19,7 +19,7 @@ const KW = [
  ["Hygiène & maison","papier essuie éponge lessive savon shampoing dentifrice sac"],
 ];
 const MASS={g:1,kg:1000}, VOL={ml:1,cl:10,l:1000};
-const COUNTABLE=["pièce","gousse","tranche","botte","sachet","boîte","pot","paquet",""];
+const COUNTABLE=["pièce","gousse","tranche","botte","sachet","boîte","pot","paquet","barquette","filet","cm",""];
 const ICON_CHECK='<svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>';
 const ICON_X='<svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>';
 
@@ -123,7 +123,10 @@ function buildList(){
       if(MASS[unit]){if(qty!==null)qty*=MASS[unit];fam="g"}else if(VOL[unit]){if(qty!==null)qty*=VOL[unit];fam="ml"}
       const key=keyName(ing.name)+"__"+keyName(fam||"u");
       let e=map.get(key);
-      if(!e){e={key,name:ing.name.trim(),fam,qty:0,hasQty:false,noQty:false,aisle:AISLES.includes(ing.aisle)?ing.aisle:guessAisle(ing.name)};map.set(key,e)}
+      const aisle=AISLES.includes(ing.aisle)?ing.aisle:guessAisle(ing.name);
+      const pl=ing.placard===true||(ing.placard===undefined&&aisle==="Condiments & épices");
+      if(!e){e={key,name:ing.name.trim(),fam,qty:0,hasQty:false,noQty:false,aisle,placard:pl};map.set(key,e)}
+      else e.placard=e.placard&&pl;
       if(qty===null||isNaN(qty))e.noQty=true;else{e.qty+=qty;e.hasQty=true}
     }
   }
@@ -301,7 +304,7 @@ function ingMatches(ingName,item){
   return b.length>0&&b.every(w=>a.some(x=>x===w||(w.length>=4&&x.startsWith(w))));
 }
 function fridgeScore(r){
-  const needed=(r.ingredients||[]).filter(i=>i.name&&i.aisle!=="Condiments & épices");
+  const needed=(r.ingredients||[]).filter(i=>i.name&&i.aisle!=="Condiments & épices"&&!i.placard);
   const have=needed.filter(i=>fridge.some(f=>ingMatches(i.name,f)));
   return {have,needed,missing:needed.filter(i=>!have.includes(i))};
 }
@@ -347,7 +350,7 @@ function renderList(){
   const all=buildList(), items=planRecipes();
   const checked=state.plan.checked||{},have=state.plan.have||{};
   const showPl=!!state.settings.showPlacard;
-  const isPl=e=>!showPl&&!e.extra&&e.aisle==="Condiments & épices";
+  const isPl=e=>!showPl&&!e.extra&&e.placard;
   const placard=all.filter(e=>isPl(e)&&!have[e.key]);
   const toBuy=all.filter(e=>!have[e.key]&&!isPl(e)),atHome=all.filter(e=>have[e.key]);
   const done=toBuy.filter(e=>checked[e.key]).length,left=toBuy.length-done;
@@ -409,7 +412,7 @@ function bindExtra(){
 }
 function listForExport(){
   const have=state.plan.have||{},showPl=!!state.settings.showPlacard;
-  return buildList().filter(e=>!have[e.key]&&(showPl||e.extra||e.aisle!=="Condiments & épices"));
+  return buildList().filter(e=>!have[e.key]&&(showPl||e.extra||!e.placard));
 }
 $("#copy-list").onclick=async()=>{
   const all=listForExport();
@@ -569,18 +572,21 @@ function renderIngs(){
 function syncIngs(){
   edit.ingredients=[...$$("#ed-ings .ing")].map((b,k)=>{const q=b.querySelector(".ing-qty").value;return{
     name:b.querySelector(".ing-name").value.trim(),qty:q===""?null:Number(q),unit:b.querySelector(".ing-unit").value,
-    aisle:b.querySelector(".aisle-sel").value,aisleManual:edit.ingredients[k]&&edit.ingredients[k].aisleManual}});
+    aisle:b.querySelector(".aisle-sel").value,aisleManual:edit.ingredients[k]&&edit.ingredients[k].aisleManual,
+    placard:edit.ingredients[k]?edit.ingredients[k].placard:undefined}});
 }
 async function saveEditor(){
   syncIngs();
   const name=$("#ed-name").value.trim();
   if(!name){toast("Donne un nom à la recette");$("#ed-name").focus();return}
-  const ings=edit.ingredients.filter(i=>i.name).map(({name,qty,unit,aisle})=>({name,qty:qty===null||isNaN(qty)?null:qty,unit,aisle}));
+  const ings=edit.ingredients.filter(i=>i.name).map(({name,qty,unit,aisle,placard})=>({name,qty:qty===null||isNaN(qty)?null:qty,unit,aisle,...(typeof placard==="boolean"?{placard}:{})}));
   if(!ings.length){toast("Ajoute au moins un ingrédient");return}
   const r={id:edit.id,name,servings:Math.max(1,parseInt($("#ed-serv").value)||state.settings.people),
     category:edit.category||"",prepTime:parseInt($("#ed-time").value)||null,ingredients:ings,
     steps:$("#ed-steps").value.split("\n").map(s=>s.trim()).filter(Boolean),notes:$("#ed-notes").value.trim()};
   if((edit.seasons||[]).length)r.seasons=SEASONS.filter(s=>edit.seasons.includes(s));
+  if(edit.tags)r.tags=edit.tags;
+  if(edit.source)r.source=edit.source;
   const token=ghToken();
   if(token){
     const btn=$("#ed-save");btn.disabled=true;btn.innerHTML='<div class="spinner"></div> Enregistrement sur GitHub…';

@@ -45,7 +45,14 @@ const VEG_IGNORED_FOR_VARIETY = ["Tomate", "Carotte"];
 
 function matchAll(text, table) { return table.filter(([, words]) => has(text, words)).map(([label]) => label); }
 
+const CACHE = new WeakMap();
 export function tagsOf(r) {
+  if (r && typeof r === "object" && CACHE.has(r)) return CACHE.get(r);
+  const t = computeTags(r);
+  if (r && typeof r === "object") CACHE.set(r, t);
+  return t;
+}
+function computeTags(r) {
   const names = (r.ingredients || []).map(i => " " + n(i.name) + " ");
   const all = names.join("|");
   let starches = matchAll(all, STARCHES);
@@ -54,7 +61,12 @@ export function tagsOf(r) {
   let meats = matchAll(all, MEATS);
   if (n(r.category) === "dessert") meats = ["Dessert"];
   else if (!meats.length) meats = ["Végétarien"];
-  const vegs = matchAll(all, VEGS).filter(v => !(v === "Chou" && /chou[- ]fleur/.test(all)));
+  let vegs = matchAll(all, VEGS).filter(v => !(v === "Chou" && /chou[- ]fleur/.test(all)));
+  // Étiquettes saisies à la main (ex. recettes importées) : elles priment sur le calcul
+  const T = r.tags || {};
+  if (Array.isArray(T.meats) && T.meats.length) meats = T.meats;
+  if (Array.isArray(T.starches)) starches = T.starches;
+  if (Array.isArray(T.vegs)) vegs = T.vegs;
   const time = Number(r.prepTime) || 0;
   const seasons = Array.isArray(r.seasons) && r.seasons.length ? r.seasons : ["Toute l'année"];
   return {
