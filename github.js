@@ -24,22 +24,35 @@ export class GitHubError extends Error {
   constructor(code, message) { super(message); this.code = code; }
 }
 
+// Une requête, réessayée deux fois si le réseau coupe (fréquent sur téléphone, surtout en 4G ou en veille).
 async function call(token, url, opts = {}) {
+  for (let attempt = 0; ; attempt++) {
+    try { return await callOnce(token, url, opts); }
+    catch (e) {
+      if (e.code !== "network" || attempt >= 2) throw e;
+      await new Promise(r => setTimeout(r, 800 * (attempt + 1)));
+    }
+  }
+}
+
+async function callOnce(token, url, opts = {}) {
+  const { allow404, ...fetchOpts } = opts;
   let res;
   try {
-    const { allow404, ...fetchOpts } = opts;
     res = await fetch(url, {
       ...fetchOpts,
       cache: "no-store",
       headers: { "Accept": "application/vnd.github+json", "Authorization": `Bearer ${token}`, "X-GitHub-Api-Version": "2022-11-28", ...(opts.headers || {}) }
     });
-  } catch (e) { throw new GitHubError("network", "Pas de connexion à GitHub"); }
-  if (res.status === 404 && opts.allow404) return null;
+  } catch (e) { throw new GitHubError("network", "Pas de connexion à GitHub, réessaie dans un instant"); }
+  if (res.status === 404 && allow404) return null;
   if (res.status === 401) throw new GitHubError("auth", "Clé GitHub refusée (invalide ou expirée)");
   if (res.status === 403 || res.status === 404) throw new GitHubError("forbidden", "La clé n'a pas le droit d'écrire dans le dépôt " + REPO);
   if (res.status === 409 || res.status === 422) throw new GitHubError("conflict", "Le fichier a changé entre-temps");
   if (!res.ok) throw new GitHubError("http", "Erreur GitHub " + res.status);
-  return res.json();
+  // Sur iPhone, une réponse coupée en cours de route donne « Load failed » : on la traite comme une coupure réseau.
+  try { return await res.json(); }
+  catch (e) { throw new GitHubError("network", "Connexion à GitHub interrompue, réessaie dans un instant"); }
 }
 
 // Lit les recettes du dépôt (version la plus récente, sans attendre la mise à jour du site).
