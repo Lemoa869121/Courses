@@ -439,28 +439,28 @@
       },
       {
         "name": "Oignon nouveau",
-        "qty": 50.0,
+        "qty": 50,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Carotte",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poireau",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -474,14 +474,14 @@
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Tranches de carré de porc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -495,21 +495,21 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 110.0,
+        "qty": 110,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Sucre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Épicerie sucrée",
         "placard": true
@@ -550,7 +550,7 @@
     "ingredients": [
       {
         "name": "Riz",
-        "qty": 110.0,
+        "qty": 110,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -564,7 +564,7 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -578,7 +578,7 @@
       },
       {
         "name": "Carotte",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -592,7 +592,7 @@
       },
       {
         "name": "Lait de coco",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Épicerie salée",
         "placard": false
@@ -613,21 +613,21 @@
       },
       {
         "name": "Épinards",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Huile de tournesol",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -641,14 +641,14 @@
       },
       {
         "name": "Beurre",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "c. à s.",
         "aisle": "Crèmerie & œufs",
         "placard": true
       },
       {
         "name": "Œuf",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -697,14 +697,14 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Potimarron",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -718,14 +718,14 @@
       },
       {
         "name": "Bœuf haché",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Épices mexicaines",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -739,7 +739,7 @@
       },
       {
         "name": "Riz",
-        "qty": 110.0,
+        "qty": 110,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -753,14 +753,14 @@
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 200.0,
+        "qty": 200,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -774,14 +774,14 @@
       },
       {
         "name": "Vinaigre de vin rouge",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -823,21 +823,21 @@
     "ingredients": [
       {
         "name": "Saucisse de Toulouse",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -858,7 +858,7 @@
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -872,7 +872,7 @@
       },
       {
         "name": "Mélange d'épices africaines",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -893,21 +893,21 @@
       },
       {
         "name": "Crème épaisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -921,7 +921,7 @@
       },
       {
         "name": "Vinaigre balsamique",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -962,7 +962,7 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -976,14 +976,14 @@
       },
       {
         "name": "Blanc de poulet",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -997,7 +997,7 @@
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -1018,7 +1018,7 @@
       },
       {
         "name": "Concentré de tomates",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie salée",
         "placard": false
@@ -1032,42 +1032,42 @@
       },
       {
         "name": "Crème liquide",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Noix de cajou",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Beurre",
-        "qty": 60.0,
+        "qty": 60,
         "unit": "g",
         "aisle": "Crèmerie & œufs",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Vinaigre de vin blanc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -1109,28 +1109,28 @@
     "ingredients": [
       {
         "name": "Riz",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Poireau",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Filet de poulet",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -1144,35 +1144,35 @@
       },
       {
         "name": "Crème liquide",
-        "qty": 200.0,
+        "qty": 200,
         "unit": "ml",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Gouda râpé",
-        "qty": 50.0,
+        "qty": 50,
         "unit": "g",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Noix de muscade",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pincée",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Beurre",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "c. à s.",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -1217,56 +1217,56 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Échalote",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Curry rouge",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Lait de coco",
-        "qty": 250.0,
+        "qty": 250,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Sauce poisson",
-        "qty": 15.0,
+        "qty": 15,
         "unit": "ml",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Émincés de bœuf",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -1327,49 +1327,49 @@
     "ingredients": [
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Carotte",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Filet de poulet",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Mélange d'épices africaines",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -1383,14 +1383,14 @@
       },
       {
         "name": "Beurre de cacahuètes",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "pot",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Cacahuètes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
@@ -1404,7 +1404,7 @@
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 250.0,
+        "qty": 250,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -1418,7 +1418,7 @@
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -1457,21 +1457,21 @@
     "ingredients": [
       {
         "name": "Poivron",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Filet de poulet",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Épices mexicaines",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -1485,21 +1485,21 @@
       },
       {
         "name": "Tomate",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Feuille de laurier",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -1513,7 +1513,7 @@
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -1568,21 +1568,21 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -1603,7 +1603,7 @@
       },
       {
         "name": "Tomate",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -1624,21 +1624,21 @@
       },
       {
         "name": "Filet de poulet",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Bouillon de bœuf",
-        "qty": 360.0,
+        "qty": 360,
         "unit": "ml",
         "aisle": "Crèmerie & œufs",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -1678,42 +1678,42 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Dés de filet de dinde",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Garam masala",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -1734,7 +1734,7 @@
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -1748,21 +1748,21 @@
       },
       {
         "name": "Lait de coco",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Vinaigre balsamique blanc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -1816,14 +1816,14 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -1851,35 +1851,35 @@
       },
       {
         "name": "Cacahuètes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Blanc de poulet",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Curry vert",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Lait de coco",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "paquet",
         "aisle": "Épicerie salée",
         "placard": false
@@ -1954,7 +1954,7 @@
       },
       {
         "name": "Courgette",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -1968,14 +1968,14 @@
       },
       {
         "name": "Riz",
-        "qty": 180.0,
+        "qty": 180,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Curry en poudre",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -2051,7 +2051,7 @@
     "ingredients": [
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -2086,7 +2086,7 @@
       },
       {
         "name": "Effiloché de bœuf",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -2100,21 +2100,21 @@
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Beurre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -2160,35 +2160,35 @@
       },
       {
         "name": "Poivron",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Tomate",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -2216,14 +2216,14 @@
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 700.0,
+        "qty": 700,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -2237,14 +2237,14 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Vinaigre balsamique blanc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -2285,28 +2285,28 @@
     "ingredients": [
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Carotte",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poireau",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -2320,14 +2320,14 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Sauce soja",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -2348,7 +2348,7 @@
       },
       {
         "name": "Filet de poulet",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -2362,14 +2362,14 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Sucre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Épicerie sucrée",
         "placard": true
@@ -2408,21 +2408,21 @@
     "ingredients": [
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon nouveau",
-        "qty": 50.0,
+        "qty": 50,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -2443,7 +2443,7 @@
       },
       {
         "name": "Filet de poulet",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -2492,7 +2492,7 @@
       },
       {
         "name": "Œuf",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -2531,35 +2531,35 @@
     "ingredients": [
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Échalote",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poivron",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -2573,7 +2573,7 @@
       },
       {
         "name": "Blanc de poulet",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -2587,7 +2587,7 @@
       },
       {
         "name": "Lait de coco",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "paquet",
         "aisle": "Épicerie salée",
         "placard": false
@@ -2601,14 +2601,14 @@
       },
       {
         "name": "Cacahuètes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -2648,28 +2648,28 @@
     "ingredients": [
       {
         "name": "Échalote",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poireau",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -2690,35 +2690,35 @@
       },
       {
         "name": "Cacahuètes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Blanc de poulet",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Curry rouge",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Lait de coco",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "paquet",
         "aisle": "Épicerie salée",
         "placard": false
@@ -2772,21 +2772,21 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -2800,14 +2800,14 @@
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Sauce soja",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -2821,28 +2821,28 @@
       },
       {
         "name": "Émincés de bœuf",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Sucre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Épicerie sucrée",
         "placard": true
       },
       {
         "name": "Vinaigre balsamique blanc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -2882,7 +2882,7 @@
     "ingredients": [
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -2896,35 +2896,35 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Champignons de Paris",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poireau",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Tranches de carré de porc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Crème liquide",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -2945,14 +2945,14 @@
       },
       {
         "name": "Vinaigre de vin rouge",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Moutarde",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -2993,42 +2993,42 @@
     "ingredients": [
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Échalote",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poireau",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Coriandre",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -3042,42 +3042,42 @@
       },
       {
         "name": "Cacahuètes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Blanc de poulet",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Curry vert",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Lait de coco",
-        "qty": 375.0,
+        "qty": 375,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Sauce poisson",
-        "qty": 15.0,
+        "qty": 15,
         "unit": "ml",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -3117,7 +3117,7 @@
     "ingredients": [
       {
         "name": "Dés de chorizo",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -3131,14 +3131,14 @@
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -3152,7 +3152,7 @@
       },
       {
         "name": "Riz",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -3180,21 +3180,21 @@
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 750.0,
+        "qty": 750,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -3241,21 +3241,21 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Riz pour risotto",
-        "qty": 210.0,
+        "qty": 210,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Champignons de Paris",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -3269,7 +3269,7 @@
       },
       {
         "name": "Blanc de poulet",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -3283,21 +3283,21 @@
       },
       {
         "name": "Fromage frais aux herbes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 1000.0,
+        "qty": 1000,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -3344,28 +3344,28 @@
     "ingredients": [
       {
         "name": "Chair à saucisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Dés de chorizo",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -3379,7 +3379,7 @@
       },
       {
         "name": "Riz pour risotto",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -3400,7 +3400,7 @@
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 1000.0,
+        "qty": 1000,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -3455,14 +3455,14 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Boulgour",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -3476,7 +3476,7 @@
       },
       {
         "name": "Champignons émincés",
-        "qty": 190.0,
+        "qty": 190,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -3490,14 +3490,14 @@
       },
       {
         "name": "Fromage de chèvre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Labneh",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -3511,21 +3511,21 @@
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 750.0,
+        "qty": 750,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Beurre",
-        "qty": 30.0,
+        "qty": 30,
         "unit": "g",
         "aisle": "Crèmerie & œufs",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -3571,28 +3571,28 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Dés de chorizo",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Thym séché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Crème épaisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -3613,7 +3613,7 @@
       },
       {
         "name": "Freekeh",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -3682,7 +3682,7 @@
     "ingredients": [
       {
         "name": "Freekeh",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -3696,21 +3696,21 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Tranches de carré de porc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -3738,14 +3738,14 @@
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -3800,7 +3800,7 @@
     "ingredients": [
       {
         "name": "Carotte",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -3814,35 +3814,35 @@
       },
       {
         "name": "Couscous perlé",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Amandes effilées",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Mélange d'épices africaines",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Chair à saucisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Chapelure panko",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie salée",
         "placard": false
@@ -3863,35 +3863,35 @@
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Beurre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Crèmerie & œufs",
         "placard": true
       },
       {
         "name": "Miel",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Épicerie sucrée",
         "placard": true
       },
       {
         "name": "Œuf",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -3931,7 +3931,7 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -3945,21 +3945,21 @@
       },
       {
         "name": "Tomate",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Couscous perlé",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Merguez",
-        "qty": 6.0,
+        "qty": 6,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -3980,7 +3980,7 @@
       },
       {
         "name": "Cumin en poudre",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -3994,7 +3994,7 @@
       },
       {
         "name": "Labneh",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -4008,7 +4008,7 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -4054,7 +4054,7 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -4068,14 +4068,14 @@
       },
       {
         "name": "Couscous perlé",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Basilic",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -4103,28 +4103,28 @@
       },
       {
         "name": "Fromage de chèvre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Origan séché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 750.0,
+        "qty": 750,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -4171,7 +4171,7 @@
     "ingredients": [
       {
         "name": "Aubergine",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -4185,7 +4185,7 @@
       },
       {
         "name": "Couscous perlé",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -4206,14 +4206,14 @@
       },
       {
         "name": "Chair à saucisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Chapelure panko",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie salée",
         "placard": false
@@ -4234,42 +4234,42 @@
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 120.0,
+        "qty": 120,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Beurre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Crèmerie & œufs",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Miel",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Épicerie sucrée",
         "placard": true
       },
       {
         "name": "Œuf",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -4309,28 +4309,28 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poivron",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Courgette",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -4344,7 +4344,7 @@
       },
       {
         "name": "Couscous perlé",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -4365,7 +4365,7 @@
       },
       {
         "name": "Persil",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -4379,21 +4379,21 @@
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Beurre",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à c.",
         "aisle": "Crèmerie & œufs",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 4.0,
+        "qty": 4,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -4442,21 +4442,21 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Dés de filet de dinde",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -4470,14 +4470,14 @@
       },
       {
         "name": "Couscous perlé",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Mélange de légumes d'été",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -4491,14 +4491,14 @@
       },
       {
         "name": "Labneh",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 525.0,
+        "qty": 525,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -4512,14 +4512,14 @@
       },
       {
         "name": "Vinaigre balsamique blanc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -4555,14 +4555,14 @@
     "ingredients": [
       {
         "name": "Merguez",
-        "qty": 6.0,
+        "qty": 6,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -4583,14 +4583,14 @@
       },
       {
         "name": "Mélange d'épices du Moyen-Orient",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Semoule",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -4611,7 +4611,7 @@
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -4625,7 +4625,7 @@
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 450.0,
+        "qty": 450,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -4678,21 +4678,21 @@
     "ingredients": [
       {
         "name": "Carotte",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -4713,14 +4713,14 @@
       },
       {
         "name": "Bœuf haché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Mélange d'épices du Moyen-Orient",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -4734,14 +4734,14 @@
       },
       {
         "name": "Semoule",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -4755,7 +4755,7 @@
       },
       {
         "name": "Lait",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "filet",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -4810,14 +4810,14 @@
     "ingredients": [
       {
         "name": "Semoule",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -4838,28 +4838,28 @@
       },
       {
         "name": "Poivron",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Tomate",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Bœuf haché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Mélange d'épices du Moyen-Orient",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -4873,14 +4873,14 @@
       },
       {
         "name": "Bouillon de bœuf",
-        "qty": 450.0,
+        "qty": 450,
         "unit": "ml",
         "aisle": "Crèmerie & œufs",
         "placard": true
       },
       {
         "name": "Beurre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -4894,7 +4894,7 @@
       },
       {
         "name": "Lait",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "filet",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -4949,49 +4949,49 @@
       },
       {
         "name": "Dés de filet de dinde",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Pâte épicée tikka masala",
-        "qty": 112.0,
+        "qty": 112,
         "unit": "g",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Chutney piquant aux oignons",
-        "qty": 60.0,
+        "qty": 60,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Curcuma en poudre",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Semoule",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Concombre",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -5005,14 +5005,14 @@
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 450.0,
+        "qty": 450,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -5050,7 +5050,7 @@
     "ingredients": [
       {
         "name": "Orzo",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -5064,7 +5064,7 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -5085,28 +5085,28 @@
       },
       {
         "name": "Poivrons grillés",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Dés de chorizo",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Blanc de poulet",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Épices mexicaines",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -5174,7 +5174,7 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -5188,49 +5188,49 @@
       },
       {
         "name": "Champignons de Paris",
-        "qty": 350.0,
+        "qty": 350,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Orzo",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Origan séché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Graines de courge",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Fromage frais aux herbes",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 525.0,
+        "qty": 525,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Beurre",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -5268,21 +5268,21 @@
     "ingredients": [
       {
         "name": "Orzo",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -5296,7 +5296,7 @@
       },
       {
         "name": "Concentré de tomates",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie salée",
         "placard": false
@@ -5310,14 +5310,14 @@
       },
       {
         "name": "Bœuf haché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Fromage frais aux herbes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -5331,7 +5331,7 @@
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 525.0,
+        "qty": 525,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -5379,7 +5379,7 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -5393,7 +5393,7 @@
       },
       {
         "name": "Basilic",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -5407,28 +5407,28 @@
       },
       {
         "name": "Épices italiennes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Chapelure panko",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Filet de poulet",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Linguine",
-        "qty": 270.0,
+        "qty": 270,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -5442,7 +5442,7 @@
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 90.0,
+        "qty": 90,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -5463,7 +5463,7 @@
       },
       {
         "name": "Miel",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à c.",
         "aisle": "Épicerie sucrée",
         "placard": true
@@ -5484,7 +5484,7 @@
       },
       {
         "name": "Huile de tournesol",
-        "qty": 4.0,
+        "qty": 4,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -5523,14 +5523,14 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -5544,7 +5544,7 @@
       },
       {
         "name": "Blanc de poulet",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -5565,14 +5565,14 @@
       },
       {
         "name": "Orzo",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Fromage frais aux herbes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -5593,7 +5593,7 @@
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 600.0,
+        "qty": 600,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -5607,7 +5607,7 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -5647,14 +5647,14 @@
     "ingredients": [
       {
         "name": "Nouilles udon fraîches",
-        "qty": 660.0,
+        "qty": 660,
         "unit": "g",
         "aisle": "Frais (traiteur)",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -5668,7 +5668,7 @@
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -5689,21 +5689,21 @@
       },
       {
         "name": "Chair à saucisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Chapelure panko",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Sauce soja au sésame",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -5717,7 +5717,7 @@
       },
       {
         "name": "Œuf",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -5731,7 +5731,7 @@
       },
       {
         "name": "Vinaigre balsamique blanc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -5767,42 +5767,42 @@
     "ingredients": [
       {
         "name": "Nouilles plates de riz",
-        "qty": 200.0,
+        "qty": 200,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Carotte",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Pak choï",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -5816,35 +5816,35 @@
       },
       {
         "name": "Chair à saucisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Sauce soja",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Pâte épicée javanaise",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Cacahuètes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Huile de tournesol",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -5882,21 +5882,21 @@
     "ingredients": [
       {
         "name": "Échalote",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -5910,14 +5910,14 @@
       },
       {
         "name": "Blanc de poulet",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Nouilles plates de riz",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -5938,7 +5938,7 @@
       },
       {
         "name": "Lait de coco",
-        "qty": 250.0,
+        "qty": 250,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": false
@@ -5952,14 +5952,14 @@
       },
       {
         "name": "Huile de tournesol",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -5997,14 +5997,14 @@
     "ingredients": [
       {
         "name": "Oignon nouveau",
-        "qty": 95.0,
+        "qty": 95,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Carotte",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -6018,35 +6018,35 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Dés de filet de dinde",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Nouilles udon fraîches",
-        "qty": 600.0,
+        "qty": 600,
         "unit": "g",
         "aisle": "Frais (traiteur)",
         "placard": false
       },
       {
         "name": "Sauce asiatique sucrée",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
@@ -6067,14 +6067,14 @@
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -6113,35 +6113,35 @@
     "ingredients": [
       {
         "name": "Chair à saucisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Carotte",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Huile de sésame",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -6169,21 +6169,21 @@
       },
       {
         "name": "Sauce umami à l'huître",
-        "qty": 75.0,
+        "qty": 75,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Nouilles udon fraîches",
-        "qty": 660.0,
+        "qty": 660,
         "unit": "g",
         "aisle": "Frais (traiteur)",
         "placard": false
       },
       {
         "name": "Cacahuètes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
@@ -6197,7 +6197,7 @@
       },
       {
         "name": "Vinaigre balsamique blanc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -6232,7 +6232,7 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -6246,35 +6246,35 @@
       },
       {
         "name": "Mélange de légumes d'hiver",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Nouilles plates de riz",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Effiloché de porc",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Sauce asiatique sucrée",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Huile de sésame",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -6295,21 +6295,21 @@
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -6345,49 +6345,49 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poireau",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon nouveau",
-        "qty": 25.0,
+        "qty": 25,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Blanc de poulet",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Sauce asiatique sucrée",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
@@ -6408,7 +6408,7 @@
       },
       {
         "name": "Nouilles de blé",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -6474,21 +6474,21 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Portobello",
-        "qty": 4.0,
+        "qty": 4,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Cacahuètes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
@@ -6502,35 +6502,35 @@
       },
       {
         "name": "Nouilles de blé",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Sauce soja",
-        "qty": 30.0,
+        "qty": 30,
         "unit": "ml",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Beurre de cacahuètes",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "pot",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Huile de sésame",
-        "qty": 15.0,
+        "qty": 15,
         "unit": "ml",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Huile de tournesol",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -6573,14 +6573,14 @@
     "ingredients": [
       {
         "name": "Pak choï",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon nouveau",
-        "qty": 50.0,
+        "qty": 50,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -6594,21 +6594,21 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Portobello",
-        "qty": 4.0,
+        "qty": 4,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Cacahuètes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
@@ -6622,35 +6622,35 @@
       },
       {
         "name": "Nouilles de blé complet",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Sauce soja",
-        "qty": 30.0,
+        "qty": 30,
         "unit": "ml",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Beurre de cacahuètes",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "pot",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Huile de sésame",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Huile de tournesol",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -6703,28 +6703,28 @@
     "ingredients": [
       {
         "name": "Nouilles de blé",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -6745,14 +6745,14 @@
       },
       {
         "name": "Pak choï",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Beurre de cacahuètes",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "pot",
         "aisle": "Épicerie sucrée",
         "placard": false
@@ -6766,35 +6766,35 @@
       },
       {
         "name": "Coriandre moulue",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Bœuf haché",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Vinaigre balsamique",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Sucre",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "c. à c.",
         "aisle": "Épicerie sucrée",
         "placard": true
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -6832,35 +6832,35 @@
     "ingredients": [
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Carotte",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poireau",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Nouilles de blé",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -6888,14 +6888,14 @@
       },
       {
         "name": "Bœuf haché",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Cumin en poudre",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -6909,14 +6909,14 @@
       },
       {
         "name": "Cacahuètes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -6930,7 +6930,7 @@
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -6976,7 +6976,7 @@
       },
       {
         "name": "Oignon nouveau",
-        "qty": 90.0,
+        "qty": 90,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -6990,21 +6990,21 @@
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Escalope de dinde",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Lait de coco",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Épicerie salée",
         "placard": false
@@ -7018,14 +7018,14 @@
       },
       {
         "name": "Nouilles de blé",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Huile de tournesol",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -7070,49 +7070,49 @@
     "ingredients": [
       {
         "name": "Chair à saucisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Courgette",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poivron",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Nouilles de blé",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -7133,21 +7133,21 @@
       },
       {
         "name": "Sauce asiatique sucrée",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Noix de cajou",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -7186,14 +7186,14 @@
     "ingredients": [
       {
         "name": "Fusilli complets",
-        "qty": 270.0,
+        "qty": 270,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Portobello",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -7228,7 +7228,7 @@
       },
       {
         "name": "Crème liquide",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -7242,7 +7242,7 @@
       },
       {
         "name": "Épinards",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -7263,7 +7263,7 @@
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -7302,21 +7302,21 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Champignons de Paris",
-        "qty": 400.0,
+        "qty": 400,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -7330,21 +7330,21 @@
       },
       {
         "name": "Conchiglie",
-        "qty": 270.0,
+        "qty": 270,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Pecorino râpé",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Crème liquide",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -7358,7 +7358,7 @@
       },
       {
         "name": "Salade",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -7425,28 +7425,28 @@
       },
       {
         "name": "Carotte",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poivrons grillés",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Chair à saucisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Chapelure panko",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie salée",
         "placard": false
@@ -7460,7 +7460,7 @@
       },
       {
         "name": "Fusilli complets",
-        "qty": 270.0,
+        "qty": 270,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -7474,28 +7474,28 @@
       },
       {
         "name": "Fromage râpé à l'italienne",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Œuf",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": true
       },
       {
         "name": "Huile d'olive",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Sucre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Épicerie sucrée",
         "placard": true
@@ -7551,14 +7551,14 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -7579,35 +7579,35 @@
       },
       {
         "name": "Conchiglie",
-        "qty": 270.0,
+        "qty": 270,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Bœuf haché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Mélange d'épices du Moyen-Orient",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Paprika fumé",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -7621,14 +7621,14 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Beurre",
-        "qty": 45.0,
+        "qty": 45,
         "unit": "g",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -7669,7 +7669,7 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -7690,28 +7690,28 @@
       },
       {
         "name": "Tomate",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Spaghetti complets",
-        "qty": 270.0,
+        "qty": 270,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Effiloché de porc",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Épices mexicaines",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -7725,14 +7725,14 @@
       },
       {
         "name": "Fromage râpé à l'italienne",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 400.0,
+        "qty": 400,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -7801,56 +7801,56 @@
       },
       {
         "name": "Tomates semi-séchées",
-        "qty": 70.0,
+        "qty": 70,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Chair à saucisse",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Chair de tomates",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Fenouil moulu",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Tagliatelle fraîches",
-        "qty": 375.0,
+        "qty": 375,
         "unit": "g",
         "aisle": "Frais (traiteur)",
         "placard": false
       },
       {
         "name": "Fromage râpé à l'italienne",
-        "qty": 30.0,
+        "qty": 30,
         "unit": "g",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -7864,7 +7864,7 @@
       },
       {
         "name": "Beurre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -7911,7 +7911,7 @@
     "ingredients": [
       {
         "name": "Tomates cerises",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "barquette",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -7925,21 +7925,21 @@
       },
       {
         "name": "Spaghetti",
-        "qty": 270.0,
+        "qty": 270,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Fromage râpé à l'italienne",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Pesto rosso",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie salée",
         "placard": false
@@ -7953,7 +7953,7 @@
       },
       {
         "name": "Jambon sec",
-        "qty": 5.0,
+        "qty": 5,
         "unit": "tranche",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -7991,28 +7991,28 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Persil",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Spaghetti",
-        "qty": 270.0,
+        "qty": 270,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
@@ -8033,21 +8033,21 @@
       },
       {
         "name": "Lardons fumés",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Crème liquide",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Pecorino râpé",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -8068,7 +8068,7 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -8104,49 +8104,49 @@
     "ingredients": [
       {
         "name": "Spaghetti",
-        "qty": 180.0,
+        "qty": 180,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Poireau",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Champignons de Paris",
-        "qty": 250.0,
+        "qty": 250,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Lardons fumés",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Pesto de champignons",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Crème liquide",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -8185,35 +8185,35 @@
     "ingredients": [
       {
         "name": "Fusilli complets",
-        "qty": 270.0,
+        "qty": 270,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Poireau",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Blanc de poulet",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Épices italiennes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -8227,7 +8227,7 @@
       },
       {
         "name": "Fromage frais aux herbes",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -8241,7 +8241,7 @@
       },
       {
         "name": "Vinaigre balsamique blanc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -8280,28 +8280,28 @@
     "ingredients": [
       {
         "name": "Oignon nouveau",
-        "qty": 50.0,
+        "qty": 50,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Chou chinois",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -8322,7 +8322,7 @@
       },
       {
         "name": "Feuilles de lasagne fraîches",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Frais (traiteur)",
         "placard": false
@@ -8336,7 +8336,7 @@
       },
       {
         "name": "Sauce soja au sésame",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -8357,7 +8357,7 @@
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -8371,7 +8371,7 @@
       },
       {
         "name": "Œuf",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -8419,14 +8419,14 @@
     "ingredients": [
       {
         "name": "Linguine",
-        "qty": 270.0,
+        "qty": 270,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -8440,14 +8440,14 @@
       },
       {
         "name": "Épinards",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Dés de chorizo",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -8489,7 +8489,7 @@
       },
       {
         "name": "Beurre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -8527,49 +8527,49 @@
     "ingredients": [
       {
         "name": "Poireau",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Champignons de Paris",
-        "qty": 400.0,
+        "qty": 400,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Spaghetti",
-        "qty": 270.0,
+        "qty": 270,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Lardons fumés",
-        "qty": 100.0,
+        "qty": 100,
         "unit": "g",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Pesto de champignons",
-        "qty": 90.0,
+        "qty": 90,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Crème liquide",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "ml",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -8608,77 +8608,77 @@
     "ingredients": [
       {
         "name": "Rigatoni",
-        "qty": 180.0,
+        "qty": 180,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Portobello",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Miso blanc",
-        "qty": 25.0,
+        "qty": 25,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Pesto de champignons",
-        "qty": 30.0,
+        "qty": 30,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Crème liquide",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Fromage râpé à l'italienne",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Épinards",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Graines de sésame",
-        "qty": 10.0,
+        "qty": 10,
         "unit": "g",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 100.0,
+        "qty": 100,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -8719,91 +8719,91 @@
     "ingredients": [
       {
         "name": "Patate douce",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Pommes de terre",
-        "qty": 375.0,
+        "qty": 375,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Paprika fumé",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Effiloché de porc",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Mélange d'épices pour BBQ",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Pain burger",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
       },
       {
         "name": "Mayonnaise",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "g",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Cheddar râpé",
-        "qty": 100.0,
+        "qty": 100,
         "unit": "g",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Salade",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Beurre",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Crèmerie & œufs",
         "placard": true
       },
       {
         "name": "Vinaigre balsamique",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -8846,21 +8846,21 @@
     "ingredients": [
       {
         "name": "Pommes de terre",
-        "qty": 750.0,
+        "qty": 750,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Paprika fumé",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Radis",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "botte",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -8874,49 +8874,49 @@
       },
       {
         "name": "Sucrine",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Mayonnaise",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Filet de poulet",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Chapelure panko",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Pain burger aux graines",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
       },
       {
         "name": "Farine",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Œuf",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -8930,14 +8930,14 @@
       },
       {
         "name": "Huile de tournesol",
-        "qty": 6.0,
+        "qty": 6,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Vinaigre balsamique blanc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -9000,14 +9000,14 @@
     "ingredients": [
       {
         "name": "Carotte",
-        "qty": 5.0,
+        "qty": 5,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -9021,21 +9021,21 @@
       },
       {
         "name": "Ciboulette",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Mayonnaise",
-        "qty": 75.0,
+        "qty": 75,
         "unit": "g",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Bœuf haché",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -9049,14 +9049,14 @@
       },
       {
         "name": "Tomme râpée",
-        "qty": 75.0,
+        "qty": 75,
         "unit": "g",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Pain burger aux graines",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
@@ -9070,7 +9070,7 @@
       },
       {
         "name": "Beurre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -9118,21 +9118,21 @@
     "ingredients": [
       {
         "name": "Pommes de terre",
-        "qty": 750.0,
+        "qty": 750,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Pain burger aux graines",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
       },
       {
         "name": "Tomate",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -9146,7 +9146,7 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -9160,14 +9160,14 @@
       },
       {
         "name": "Mayonnaise",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Bœuf haché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -9229,14 +9229,14 @@
     "ingredients": [
       {
         "name": "Pommes de terre",
-        "qty": 750.0,
+        "qty": 750,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -9257,7 +9257,7 @@
       },
       {
         "name": "Bœuf haché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -9271,21 +9271,21 @@
       },
       {
         "name": "Mayonnaise",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Pain burger aux graines",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -9299,7 +9299,7 @@
       },
       {
         "name": "Vinaigre de vin rouge",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -9338,56 +9338,56 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Filet de poulet",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Mélange de carotte, chou rouge et blanc",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Mayonnaise",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Ketchup",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Mélange d'épices pour BBQ",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Pain burger",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
       },
       {
         "name": "Sucre",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "c. à s.",
         "aisle": "Épicerie sucrée",
         "placard": true
@@ -9408,7 +9408,7 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -9422,7 +9422,7 @@
       },
       {
         "name": "Miel",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Épicerie sucrée",
         "placard": true
@@ -9462,28 +9462,28 @@
     "ingredients": [
       {
         "name": "Pommes de terre",
-        "qty": 750.0,
+        "qty": 750,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Bœuf haché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -9497,28 +9497,28 @@
       },
       {
         "name": "Gouda râpé",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Pain burger",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
       },
       {
         "name": "Chutney piquant aux oignons",
-        "qty": 60.0,
+        "qty": 60,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -9566,63 +9566,63 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Patate douce",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Pommes de terre",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Poivrons grillés",
-        "qty": 180.0,
+        "qty": 180,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Petit pain",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
       },
       {
         "name": "Graines de courge",
-        "qty": 30.0,
+        "qty": 30,
         "unit": "g",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Crème épaisse",
-        "qty": 80.0,
+        "qty": 80,
         "unit": "g",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 1000.0,
+        "qty": 1000,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -9671,7 +9671,7 @@
     "ingredients": [
       {
         "name": "Patate douce",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -9685,21 +9685,21 @@
       },
       {
         "name": "Thym séché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Oignon nouveau",
-        "qty": 50.0,
+        "qty": 50,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -9720,7 +9720,7 @@
       },
       {
         "name": "Garam masala",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -9741,7 +9741,7 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -9790,14 +9790,14 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Pommes de terre",
-        "qty": 300.0,
+        "qty": 300,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -9818,35 +9818,35 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Petit pain au pavot",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
       },
       {
         "name": "Noisettes",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Épicerie sucrée",
         "placard": false
       },
       {
         "name": "Fromage frais aux herbes",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "g",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Lait de coco",
-        "qty": 150.0,
+        "qty": 150,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": false
@@ -9860,7 +9860,7 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -9909,21 +9909,21 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Cumin en poudre",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -9951,21 +9951,21 @@
       },
       {
         "name": "Fromage de chèvre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Pain pita",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
@@ -9979,7 +9979,7 @@
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 400.0,
+        "qty": 400,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -10034,7 +10034,7 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -10048,14 +10048,14 @@
       },
       {
         "name": "Potimarron",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Petit pain",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
@@ -10090,28 +10090,28 @@
       },
       {
         "name": "Yaourt à la grecque",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Noix de muscade",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pincée",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 750.0,
+        "qty": 750,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -10159,21 +10159,21 @@
     "ingredients": [
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -10201,7 +10201,7 @@
       },
       {
         "name": "Pain de campagne",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "tranche",
         "aisle": "Boulangerie",
         "placard": false
@@ -10215,14 +10215,14 @@
       },
       {
         "name": "Lait de coco",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "paquet",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Bouillon de légumes",
-        "qty": 225.0,
+        "qty": 225,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
@@ -10273,14 +10273,14 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -10294,7 +10294,7 @@
       },
       {
         "name": "Bœuf haché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -10315,28 +10315,28 @@
       },
       {
         "name": "Tortillas",
-        "qty": 6.0,
+        "qty": 6,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
       },
       {
         "name": "Crème épaisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Vinaigre de vin rouge",
-        "qty": 6.0,
+        "qty": 6,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -10350,7 +10350,7 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -10389,14 +10389,14 @@
     "ingredients": [
       {
         "name": "Merguez",
-        "qty": 6.0,
+        "qty": 6,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -10417,21 +10417,21 @@
       },
       {
         "name": "Tomate",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Persil plat et menthe",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Mélange d'épices du Moyen-Orient",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -10445,14 +10445,14 @@
       },
       {
         "name": "Pain pita",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boulangerie",
         "placard": false
       },
       {
         "name": "Huile d'olive",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -10473,7 +10473,7 @@
       },
       {
         "name": "Œuf",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -10514,7 +10514,7 @@
     "ingredients": [
       {
         "name": "Patate douce",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -10528,21 +10528,21 @@
       },
       {
         "name": "Thym séché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
       },
       {
         "name": "Oignon nouveau",
-        "qty": 50.0,
+        "qty": 50,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -10563,7 +10563,7 @@
       },
       {
         "name": "Garam masala",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Condiments & épices",
         "placard": false
@@ -10584,7 +10584,7 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -10633,7 +10633,7 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -10654,21 +10654,21 @@
       },
       {
         "name": "Pommes de terre",
-        "qty": 750.0,
+        "qty": 750,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Fromage râpé à l'italienne",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "sachet",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Bœuf haché",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -10689,14 +10689,14 @@
       },
       {
         "name": "Salade",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "sachet",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Beurre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -10710,7 +10710,7 @@
       },
       {
         "name": "Huile d'olive",
-        "qty": 6.0,
+        "qty": 6,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -10765,28 +10765,28 @@
     "ingredients": [
       {
         "name": "Gousse d'ail",
-        "qty": 2.0,
+        "qty": 2,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Gingembre frais",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "cm",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Oignon nouveau",
-        "qty": 50.0,
+        "qty": 50,
         "unit": "g",
         "aisle": "Fruits & légumes",
         "placard": false
       },
       {
         "name": "Patate douce",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -10800,7 +10800,7 @@
       },
       {
         "name": "Dés de filet de dinde",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
@@ -10821,28 +10821,28 @@
       },
       {
         "name": "Lait de coco",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Bouillon de volaille",
-        "qty": 400.0,
+        "qty": 400,
         "unit": "ml",
         "aisle": "Épicerie salée",
         "placard": true
       },
       {
         "name": "Huile de tournesol",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à s.",
         "aisle": "Condiments & épices",
         "placard": true
       },
       {
         "name": "Vinaigre balsamique blanc",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Condiments & épices",
         "placard": true
@@ -10887,7 +10887,7 @@
       },
       {
         "name": "Gousse d'ail",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -10901,21 +10901,21 @@
       },
       {
         "name": "Lardons fumés",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "paquet",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Lentilles vertes",
-        "qty": 180.0,
+        "qty": 180,
         "unit": "g",
         "aisle": "Épicerie salée",
         "placard": false
       },
       {
         "name": "Feuille de laurier",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "",
         "aisle": "Fruits & légumes",
         "placard": false
@@ -10929,21 +10929,21 @@
       },
       {
         "name": "Saucisse de Toulouse",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "",
         "aisle": "Boucherie & poisson",
         "placard": false
       },
       {
         "name": "Crème épaisse",
-        "qty": 1.0,
+        "qty": 1,
         "unit": "pot",
         "aisle": "Crèmerie & œufs",
         "placard": false
       },
       {
         "name": "Beurre",
-        "qty": 3.0,
+        "qty": 3,
         "unit": "c. à c.",
         "aisle": "Crèmerie & œufs",
         "placard": true
@@ -12077,5 +12077,464 @@
       "Dans un plat, étalez l'écrasé de pommes de terre, ajoutez les crevettes avec leur sauce, terminez avec de la mozzarella. Enfournez à 180°C pendant 5 à 10 minutes jusqu'à ce que ce soit bien gratiné. Astuce: Laissez le gratin refroidir légèrement avant de servir."
     ],
     "notes": "Vous pouvez remplacer les crevettes par du poulet ou du saumon selon vos préférences.\nImportée de WeChef."
+  },
+  {
+    "id": "wc-boulettes-d-aubergine-facon-parmigiana",
+    "name": "Boulettes d'aubergine façon parmigiana",
+    "servings": 4,
+    "category": "Végé",
+    "prepTime": 65,
+    "ingredients": [
+      {
+        "name": "aubergine",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 1,
+        "unit": "c. à s.",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "sel",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "poivre",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "paprika",
+        "qty": 1,
+        "unit": "c. à c.",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "ail en poudre",
+        "qty": 1,
+        "unit": "c. à c.",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "oignon en poudre",
+        "qty": 1,
+        "unit": "c. à c.",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "tomates séchées",
+        "qty": 6,
+        "unit": "",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "basilic frais",
+        "qty": null,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "parmesan râpé",
+        "qty": 30,
+        "unit": "g",
+        "aisle": "Crèmerie & œufs"
+      },
+      {
+        "name": "œuf battu",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Crèmerie & œufs"
+      },
+      {
+        "name": "chapelure",
+        "qty": 4,
+        "unit": "c. à s.",
+        "aisle": "Épicerie salée"
+      }
+    ],
+    "steps": [
+      "Couper l'aubergine en quartiers et les déposer dans un plat allant au four. Assaisonner avec un filet d'huile d'olive, du sel, du poivre, du paprika, de l'ail et de l'oignon en poudre.",
+      "Enfourner à 180°C pendant 30 minutes, jusqu'à ce qu'elle soit bien fondante.",
+      "Placer l'aubergine rôtie dans un mixeur avec les tomates séchées, le basilic, le parmesan, l'œuf et la chapelure. Mixer jusqu'à obtenir une pâte homogène.",
+      "Former des boulettes avec la pâte obtenue.",
+      "Faire chauffer un peu d'huile d'olive dans une poêle et faire dorer les boulettes jusqu'à ce qu'elles soient bien colorées. Astuce: Retourner les boulettes pour qu'elles soient dorées de tous les côtés."
+    ],
+    "notes": "Ces boulettes peuvent être servies avec des spaghetti à la sauce tomate pour un repas complet.\nImportée de Boulettes-d-aubergine-facon-parmigiana.pdf."
+  },
+  {
+    "id": "wc-curry-d-aubergines-coco-cacahouete",
+    "name": "Curry d'aubergines coco cacahouète",
+    "servings": 4,
+    "category": "Végé",
+    "prepTime": 60,
+    "ingredients": [
+      {
+        "name": "huile de coco désodorisée",
+        "qty": 15,
+        "unit": "g",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "oignon",
+        "qty": 150,
+        "unit": "g",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "gingembre râpé",
+        "qty": 15,
+        "unit": "g",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "ail",
+        "qty": 2,
+        "unit": "gousse",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "aubergine",
+        "qty": 400,
+        "unit": "g",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "pâte de curry",
+        "qty": 30,
+        "unit": "g",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "bouillon de légumes",
+        "qty": 250,
+        "unit": "g",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "lentilles corail",
+        "qty": 200,
+        "unit": "g",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "lait de coco",
+        "qty": 400,
+        "unit": "g",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "tomates concassées",
+        "qty": 400,
+        "unit": "g",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "chou kale",
+        "qty": 100,
+        "unit": "g",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "beurre de cacahuète",
+        "qty": 30,
+        "unit": "g",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "riz basmati",
+        "qty": 250,
+        "unit": "g",
+        "aisle": "Épicerie salée"
+      }
+    ],
+    "steps": [
+      "Fais chauffer l'huile de coco dans une poêle, puis fais revenir l'oignon coupé avec le gingembre et l'ail râpés.",
+      "Ajoute l'aubergine coupée en morceaux avec la pâte de curry et laisse cuire quelques minutes pour enrober le tout.",
+      "Verse le bouillon de légumes, puis ajoute les lentilles corail, le lait de coco et les tomates concassées.",
+      "Incorpore le chou kale et le beurre de cacahuète, mélange bien, et laisse mijoter à feu doux jusqu'à ce que les aubergines soient fondantes et les lentilles cuites.",
+      "Sers bien chaud avec le riz basmati."
+    ],
+    "notes": "Vous pouvez remplacer le chou kale par des épinards si vous le souhaitez.\nImportée de Curry-d-aubergines-coco-cacahouete.pdf."
+  },
+  {
+    "id": "wc-orzo-au-brocoli-et-creme-avec-poisson-au-four",
+    "name": "Orzo au brocoli et crème avec poisson au four",
+    "servings": 2,
+    "category": "Poisson",
+    "prepTime": 20,
+    "ingredients": [
+      {
+        "name": "échalotes",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "ail",
+        "qty": 2,
+        "unit": "gousse",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "brocoli",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "orzo",
+        "qty": null,
+        "unit": "",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "bouillon",
+        "qty": null,
+        "unit": "",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "crème épaisse",
+        "qty": 1,
+        "unit": "c. à s.",
+        "aisle": "Crèmerie & œufs"
+      },
+      {
+        "name": "fromage type boursin",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Crèmerie & œufs"
+      },
+      {
+        "name": "sel",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "poivre",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "noix de muscade",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "poisson",
+        "qty": null,
+        "unit": "",
+        "aisle": "Boucherie & poisson"
+      },
+      {
+        "name": "moutarde",
+        "qty": 1,
+        "unit": "c. à s.",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "paprika",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 1,
+        "unit": "c. à s.",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "zeste de citron",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "chapelure",
+        "qty": 1,
+        "unit": "c. à s.",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "ciboulette séchée",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      }
+    ],
+    "steps": [
+      "Hacher finement les échalotes et l'ail. Couper le brocoli en petites fleurettes.",
+      "Dans une poêle, faire revenir les échalotes et l'ail dans un filet d'huile d'olive. Ajouter le brocoli, l'orzo, le sel et le poivre. Mélanger bien et couvrir avec le bouillon de légumes. Remuer constamment pour éviter que ça accroche. Astuce: Ajouter du bouillon si nécessaire, comme pour un risotto.",
+      "Préparer la marinade pour le poisson avec la moutarde, le paprika, la ciboulette séchée, le poivre, le sel et l'huile d'olive. Badigeonner les filets de poisson avec la marinade. Ajouter un peu de zeste de citron et de chapelure. Astuce: Le zeste de citron apporte de la fraîcheur.",
+      "Cuire les filets de poisson au four à 180°C pendant 10 minutes. Astuce: La chapelure donnera un côté croustillant.",
+      "Ajouter une cuillère de crème épaisse et du fromage ail et fines herbes à l'orzo. Râper un peu de noix de muscade par-dessus. Astuce: La noix de muscade se marie bien avec le brocoli."
+    ],
+    "notes": "Un plat rapide et délicieux, parfait pour un dîner en semaine.\nImportée de Orzo-au-brocoli-et-creme-avec-poisson-au-four.pdf."
+  },
+  {
+    "id": "wc-soupe-reconfortante-et-briques-au-poulet-et-boursin",
+    "name": "Soupe réconfortante et briques au poulet et Boursin",
+    "servings": 4,
+    "category": "Soupe",
+    "prepTime": 65,
+    "ingredients": [
+      {
+        "name": "blancs de poulet",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Boucherie & poisson"
+      },
+      {
+        "name": "ail",
+        "qty": 2,
+        "unit": "gousse",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "paprika",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "curcuma",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "oignon en poudre",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "sel",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "poivre",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 1,
+        "unit": "c. à s.",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "poireaux",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "céleri",
+        "qty": null,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "carottes",
+        "qty": 3,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "patates douces",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "pommes de terre entières",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "eau ou bouillon",
+        "qty": 1,
+        "unit": "l",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "thym",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "Boursin",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Crèmerie & œufs"
+      },
+      {
+        "name": "fromage frais",
+        "qty": 2,
+        "unit": "c. à s.",
+        "aisle": "Crèmerie & œufs"
+      },
+      {
+        "name": "persil",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "paprika fumé",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "brick",
+        "qty": null,
+        "unit": "",
+        "aisle": "Frais (traiteur)"
+      },
+      {
+        "name": "huile d'olive pour la cuisson",
+        "qty": 1,
+        "unit": "c. à s.",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "herbes",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "flocons de piment fumé",
+        "qty": 1,
+        "unit": "pincée",
+        "aisle": "Condiments & épices"
+      }
+    ],
+    "steps": [
+      "Préparer les légumes pour la soupe. Dans un faitout, chauffer un filet d'huile d'olive et faire colorer les blancs de poulet avec les épices (paprika, curcuma, oignon en poudre, sel, poivre) sans les cuire entièrement. Astuce: Ne pas cuire complètement le poulet à cette étape.",
+      "Retirer le poulet et ajouter les poireaux et le céleri dans le faitout. Ajouter ensuite les carottes et les patates douces avec quelques épices et du thym. Laisser bien colorer. Astuce: La coloration des légumes est importante pour le goût.",
+      "Couvrir avec de l'eau ou du bouillon, remettre les blancs de poulet et ajouter les pommes de terre entières. Laisser cuire environ 25 minutes. Astuce: Assurez-vous que tous les ingrédients sont bien immergés.",
+      "Retirer le poulet et les pommes de terre. Écraser les pommes de terre avec le fromage frais, le Boursin et le persil. Ajouter le poulet effiloché à la main et un peu de paprika fumé pour faire la farce des briques. Astuce: Bien mélanger pour obtenir une farce homogène.",
+      "Former les briques avec la farce en utilisant les feuilles de brick. Les faire frire avec un filet d'huile d'olive jusqu'à ce qu'elles soient dorées. Astuce: Pas besoin de plonger les briques dans un bain d'huile.",
+      "Mixer la soupe jusqu'à obtenir une texture lisse. Servir avec un filet d'huile d'olive, des herbes et des flocons de piment fumé. Astuce: Assurez-vous que la soupe est bien chaude avant de servir."
+    ],
+    "notes": "Un plat parfait pour les soirées fraîches, à déguster en famille.\nImportée de Soupe-reconfortante-et-briques-au-poulet-et-Boursin.pdf."
   }
 ]
