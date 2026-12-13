@@ -199,83 +199,72 @@
     "id": "local-mwpi08l3i64omo",
     "name": "Gnocchis de patate douce et épinards",
     "servings": 4,
-    "category": "Pâtes & riz",
+    "category": "Végé",
     "prepTime": 40,
     "ingredients": [
       {
         "name": "patate douce cuite",
         "qty": 1,
-        "unit": "",
-        "aisle": "Fruits & légumes"
+        "unit": ""
       },
       {
         "name": "épinards cuits",
         "qty": 150,
-        "unit": "g",
-        "aisle": "Fruits & légumes"
+        "unit": "g"
       },
       {
         "name": "farine",
         "qty": 250,
-        "unit": "g",
-        "aisle": "Épicerie salée"
+        "unit": "g"
       },
       {
         "name": "jaunes d'œuf",
         "qty": 2,
-        "unit": "",
-        "aisle": "Crèmerie & œufs"
+        "unit": ""
       },
       {
         "name": "œuf",
         "qty": 1,
-        "unit": "",
-        "aisle": "Crèmerie & œufs"
+        "unit": ""
       },
       {
-        "name": "c. à café de sel",
+        "name": "sel",
         "qty": 1,
-        "unit": "",
-        "aisle": "Boissons"
+        "unit": "c. à c."
       },
       {
         "name": "thym frais",
         "qty": 1,
-        "unit": "pincée",
-        "aisle": "Fruits & légumes"
+        "unit": "pincée"
       },
       {
         "name": "crème liquide entière",
         "qty": null,
-        "unit": "",
-        "aisle": "Crèmerie & œufs"
+        "unit": ""
       },
       {
         "name": "parmesan",
-        "qty": 1,
-        "unit": "",
-        "aisle": "Crèmerie & œufs"
+        "qty": null,
+        "unit": ""
       },
       {
-        "name": "c. à soupe d'huile d'olive",
+        "name": "huile d'olive",
         "qty": 1,
-        "unit": "",
-        "aisle": "Condiments & épices"
+        "unit": "c. à s."
       },
       {
-        "name": "c. à soupe de beurre",
+        "name": "beurre",
         "qty": 1,
-        "unit": "",
-        "aisle": "Crèmerie & œufs"
+        "unit": "c. à s."
       },
       {
-        "name": "c. à café de purée d'ail",
+        "name": "purée d'ail",
         "qty": 1,
-        "unit": "",
-        "aisle": "Boissons"
+        "unit": "c. à c."
       }
     ],
     "steps": [
+      "20 min 20 min Moyen 4",
       "Écraser la patate douce cuite et les épinards hachés dans un bol.",
       "Dans un autre bol, fouetter les jaunes d'œuf et l'œuf entier. Ajouter la purée de patate douce et d'épinards, puis bien mélanger.",
       "Ajouter le sel, la farine et l'huile d'olive au mélange. Former une pâte collante. Astuce: La pâte sera collante, c'est normal.",
@@ -284,7 +273,12 @@
       "Faire fondre le beurre et l'huile d'olive dans une poêle, ajouter le thym frais et faire griller les gnocchis.",
       "Ajouter la crème liquide et la purée d'ail dans la poêle, puis les lamelles de parmesan. Laisser mijoter à feu très doux pendant 10 minutes."
     ],
-    "notes": "Un plat idéal pour faire manger des légumes aux enfants de manière gourmande."
+    "notes": "Un plat idéal pour faire manger des légumes aux enfants de manière gourmande.\nImportée de WeChef.",
+    "tags": {
+      "starches": [
+        "Gnocchis"
+      ]
+    }
   },
   {
     "id": "local-mwpi0pzwkdxspa",
@@ -10986,5 +10980,1102 @@
     "seasons": [
       "Hiver"
     ]
+  },
+  {
+    "id": "wc-soupe-italienne-au-poulet-et-poireaux-au-parmesan",
+    "name": "Soupe italienne au poulet et poireaux au parmesan",
+    "servings": 4,
+    "category": "Soupe",
+    "prepTime": 50,
+    "ingredients": [
+      {
+        "name": "blanc de poireau",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "beurre",
+        "qty": 4,
+        "unit": "c. à s."
+      },
+      {
+        "name": "ail",
+        "qty": 3,
+        "unit": "gousse"
+      },
+      {
+        "name": "bouillon de légumes",
+        "qty": 3,
+        "unit": "l"
+      },
+      {
+        "name": "épices italiennes",
+        "qty": 2,
+        "unit": "c. à s."
+      },
+      {
+        "name": "citron",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "poulet rôti effiloché",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "crème fraîche",
+        "qty": 5,
+        "unit": "c. à s."
+      },
+      {
+        "name": "parmesan râpé",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "pâtes au choix",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "sel",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "poivre",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "10 min 40 min Moyen 4",
+      "Dans une grande casserole, fais fondre le beurre puis ajoute le poireau finement émincé. Laisse-le revenir doucement quelques minutes jusqu'à ce qu'il soit bien fondant.",
+      "Ajoute l'ail râpé et fais revenir encore une minute.",
+      "Verse ensuite le bouillon de légumes chaud, ajoute les épices italiennes et laisse mijoter une dizaine de minutes.",
+      "Incorpore le poulet effiloché rôti (ou le blanc de poulet cru que tu retireras ensuite pour l'effilocher) et poursuis la cuisson.",
+      "Quand le poulet est cuit, ajoute le jus et le zeste de citron, les pâtes et la crème fraîche. Laisse cuire jusqu'à ce que les pâtes soient tendres.",
+      "Termine par une bonne dose de parmesan. Serre chaud avec un filet d'huile d'olive, un peu de crème fraîche et encore du parmesan sur le dessus."
+    ],
+    "notes": "Cette soupe est idéale pour les soirées froides et peut être adaptée avec différents types de pâtes selon vos préférences.\nImportée de WeChef."
+  },
+  {
+    "id": "wc-soupe-de-poulet-aux-petites-pates",
+    "name": "Soupe de poulet aux petites pâtes",
+    "servings": 4,
+    "category": "Soupe",
+    "prepTime": 45,
+    "ingredients": [
+      {
+        "name": "cuisses de poulet",
+        "qty": 3,
+        "unit": ""
+      },
+      {
+        "name": "paprika fumé",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "cannelle en poudre",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "curcuma",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "sel",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "poivre",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "oignon",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "carottes",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "poireau",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "bouillon de légumes ou de volaille",
+        "qty": 1,
+        "unit": "l"
+      },
+      {
+        "name": "petites pâtes",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "coriandre ou persil",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "citron",
+        "qty": 1,
+        "unit": "c. à s."
+      }
+    ],
+    "steps": [
+      "15 min 30 min Moyen 4",
+      "Assaisonner les cuisses de poulet avec le paprika fumé, la cannelle, le curcuma, le sel et le poivre. Malaxer pour bien imprégner les épices. Astuce: Assurez-vous que les épices couvrent bien le poulet.",
+      "Dans une cocotte, faire chauffer l'huile d'olive et faire dorer les morceaux de poulet des deux côtés jusqu'à ce qu'ils soient bien grillés. Retirer et réserver. Astuce: Ne pas surcharger la cocotte pour une meilleure cuisson.",
+      "Émincer l'oignon, couper les carottes en rondelles et émincer le poireau. Faire revenir les légumes dans l'huile de cuisson du poulet à feu moyen pendant 5 minutes. Astuce: Remuer régulièrement pour éviter que les légumes ne brûlent.",
+      "Ajouter le bouillon de légumes ou de volaille et les petites pâtes. Remettre les cuisses de poulet dans la cocotte. Astuce: Assurez-vous que le bouillon couvre bien tous les ingrédients.",
+      "Faire mijoter à couvert pendant 15 minutes jusqu'à ce que les pâtes soient fondantes. Astuce: Vérifier la cuisson des pâtes avant de retirer du feu.",
+      "Retirer le poulet, l'effilocher et le remettre dans la soupe. Ajouter la coriandre ou le persil haché. Astuce: Effilocher le poulet avec deux fourchettes pour un meilleur résultat.",
+      "Servir la soupe bien chaude avec du jus de citron. Astuce: Ajouter le jus de citron juste avant de servir pour un goût frais."
+    ],
+    "notes": "Cette soupe est parfaite pour les soirées fraîches et peut être adaptée avec d'autres légumes selon vos goûts.\nImportée de WeChef."
+  },
+  {
+    "id": "wc-soupe-de-legumes-a-l-effiloche-de-poulet",
+    "name": "Soupe de légumes à l'effiloché de poulet",
+    "servings": 4,
+    "category": "Soupe",
+    "prepTime": 50,
+    "ingredients": [
+      {
+        "name": "oignon",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "carotte",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "pomme de terre",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "courgette",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "tomates",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "blanc de poulet",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 2,
+        "unit": "c. à s."
+      },
+      {
+        "name": "cube de bouillon de légumes",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "eau chaude",
+        "qty": 1.2,
+        "unit": "l",
+        "placard": true
+      },
+      {
+        "name": "gingembre moulu",
+        "qty": 0.5,
+        "unit": "c. à c."
+      },
+      {
+        "name": "paprika",
+        "qty": 0.5,
+        "unit": "c. à c."
+      },
+      {
+        "name": "curcuma",
+        "qty": 0.5,
+        "unit": "c. à c."
+      },
+      {
+        "name": "sel",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "poivre",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "céleri (branche)",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "persil",
+        "qty": 1,
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "10 min 40 min Facile 4",
+      "Dans une marmite, fais chauffer l'huile d'olive puis dépose le blanc de poulet et laisse-le saisir quelques minutes sur chaque face.",
+      "Ajoute l'oignon émincé, la carotte coupée en rondelles, la pomme de terre en cubes, la courgette en morceaux et les tomates coupées grossièrement.",
+      "Assaisonne avec le sel, le poivre, le gingembre et le paprika, puis ajoute le bouquet de céleri et de persil.",
+      "Émiette le cube de bouillon, verse l'eau chaude jusqu'à couvrir largement les légumes et laisse cuire à feu moyen pendant environ 25 à 30 minutes, jusqu'à ce que les légumes soient bien fondants.",
+      "Retire ensuite le blanc de poulet ainsi que le bouquet d'herbes, mixe la soupe jusqu'à obtenir une texture bien lisse et veloutée.",
+      "Effiloche le poulet à la fourchette puis remets-le dans la soupe avant de servir bien chaud."
+    ],
+    "notes": "Cette soupe est idéale pour un repas réconfortant et sain.\nImportée de WeChef."
+  },
+  {
+    "id": "wc-soupe-de-lasagnes-a-la-viande",
+    "name": "Soupe de lasagnes à la viande",
+    "servings": 5,
+    "category": "Soupe",
+    "prepTime": 60,
+    "ingredients": [
+      {
+        "name": "oignon",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "ail",
+        "qty": 3,
+        "unit": "gousse"
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 2,
+        "unit": "c. à s."
+      },
+      {
+        "name": "viande hachée",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "merguez",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "concentré de tomates",
+        "qty": 2,
+        "unit": "c. à s."
+      },
+      {
+        "name": "coulis de tomates",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "bouillon (bœuf ou légumes)",
+        "qty": 1,
+        "unit": "l"
+      },
+      {
+        "name": "paprika",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "origan séché",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "sel",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "poivre",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "crème liquide",
+        "qty": 25,
+        "unit": "cl"
+      },
+      {
+        "name": "feuilles de lasagne",
+        "qty": 7,
+        "unit": ""
+      },
+      {
+        "name": "ricotta",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "parmesan râpé",
+        "qty": 40,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "15 min 45 min Moyen 5",
+      "Dans une cocotte, fais revenir un oignon émincé dans un peu d'huile d'olive jusqu'à ce qu'il soit translucide.",
+      "Ajoute trois gousses d'ail hachées, puis un mélange de viande hachée et la chair de merguez, et fais bien dorer.",
+      "Incorpore deux cuillères à soupe de concentré de tomates, laisse revenir deux minutes.",
+      "Ajoute une boîte de colis tomates, un litre de bouillon, le paprika, l'origan, du sel et du poivre. Laisse mijoter une quinzaine de minutes.",
+      "Verse une boîte entière de crème liquide et ajoute les morceaux de lasagnes cassés directement dans la cocotte. Laisse cuire jusqu'à ce que les pâtes soient tendres et que la soupe soit bien onctueuse.",
+      "Pendant ce temps, mélange de la ricotta avec du parmesan, du sel et du poivre.",
+      "Serre la soupe bien chaude avec une généreuse cuillère de ce mélange au centre pour un effet fondant et ultra gourmand."
+    ],
+    "notes": "Un plat réconfortant parfait pour les soirées en famille.\nImportée de WeChef.",
+    "tags": {
+      "meats": [
+        "Bœuf"
+      ],
+      "starches": [
+        "Pâtes"
+      ]
+    }
+  },
+  {
+    "id": "wc-saumon-et-pates-aux-epinards",
+    "name": "Saumon et Pâtes aux Épinards",
+    "servings": 2,
+    "category": "Poisson",
+    "prepTime": 50,
+    "ingredients": [
+      {
+        "name": "saumon frais",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "pâtes",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "petits oignons",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "ail",
+        "qty": 2,
+        "unit": "gousse"
+      },
+      {
+        "name": "concentré de tomates",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "tomates séchées",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "huile de tomates séchées",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "eau chaude",
+        "qty": 500,
+        "unit": "ml",
+        "placard": true
+      },
+      {
+        "name": "cube de bouillon de volaille",
+        "qty": 0.5,
+        "unit": ""
+      },
+      {
+        "name": "crème liquide",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "épinards frais",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "parmesan en morceau",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "name": "parmesan râpé",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "name": "épices italiennes",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "sel",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "poivre",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "paprika",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "cottage cheese ou fromage",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "basilic frais",
+        "qty": 1,
+        "unit": "pincée"
+      },
+      {
+        "name": "piment",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "15 min 35 min Moyen 2",
+      "Couper le saumon en petits morceaux, puis l'assaisonner avec de l'ail, du sel, du poivre, du paprika et un filet d'huile d'olive.",
+      "Dans une marmite, faire chauffer l'huile des tomates séchées et saisir rapidement les morceaux de saumon sur toutes les faces. Retirer la peau, puis réserver le saumon.",
+      "Dans la même marmite, faire revenir les oignons finement émincés avec une gousse d'ail râpée.",
+      "Ajouter les pâtes crues, les épices italiennes, le concentré de tomates et les tomates séchées finement coupées. Faire revenir environ 5 minutes en mélangeant bien pour que les pâtes s'imprègnent de toutes les saveurs.",
+      "Verser l'eau chaude, ajouter le demi-cube de bouillon de volaille et laisser cuire à feu moyen en remuant régulièrement jusqu'à ce que les pâtes soient presque cuites."
+    ],
+    "notes": "Ajoutez le saumon et les épinards à la fin pour une cuisson parfaite.\nImportée de WeChef.",
+    "tags": {
+      "meats": [
+        "Poisson"
+      ]
+    }
+  },
+  {
+    "id": "wc-roule-de-pommes-de-terre-a-la-viande-et-aux-auberg",
+    "name": "Roulé de pommes de terre à la viande et aux aubergines",
+    "servings": 4,
+    "category": "Viande",
+    "prepTime": 90,
+    "ingredients": [
+      {
+        "name": "pommes de terre",
+        "qty": 6,
+        "unit": ""
+      },
+      {
+        "name": "mozzarella râpée",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 3,
+        "unit": "c. à s."
+      },
+      {
+        "name": "paprika doux",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "oignon",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "ail",
+        "qty": 2,
+        "unit": "gousse"
+      },
+      {
+        "name": "aubergines",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "poivron rouge",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "viande hachée",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "concentré de tomate",
+        "qty": 2,
+        "unit": "c. à s."
+      },
+      {
+        "name": "fromage frais",
+        "qty": 2,
+        "unit": "c. à s."
+      },
+      {
+        "name": "persil frais ciselé",
+        "qty": 2,
+        "unit": "c. à s."
+      },
+      {
+        "name": "paprika fumé",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "sel",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "poivre",
+        "qty": 0.5,
+        "unit": "c. à c."
+      }
+    ],
+    "steps": [
+      "30 min 1 h Moyen 4",
+      "Préchauffer le four à 200 °C. Couper les pommes de terre en rondelles très fines à l'aide d'une mandoline. Astuce: Utilisez une mandoline pour obtenir des tranches uniformes.",
+      "Sur une plaque recouverte de papier cuisson, répartir une partie de la mozzarella, puis disposer les rondelles de pommes de terre en les faisant légèrement se chevaucher pour former une grande couche régulière. Arroser d'huile d'olive, saupoudrer de paprika et parsemer du reste de mozzarella. Astuce: Veillez à bien recouvrir toute la surface avec les pommes de terre.",
+      "Enfourner pendant environ 30 minutes, jusqu'à ce que les pommes de terre soient bien cuites et légèrement dorées. Astuce: Surveillez la cuisson pour éviter que les pommes de terre ne brûlent.",
+      "Pendant ce temps, faire revenir l'oignon émincé dans une poêle avec un filet d'huile d'olive, puis ajouter l'ail haché et le persil. Astuce: Faites attention à ne pas brûler l'ail.",
+      "Ajouter les aubergines et le poivron rouge, puis laisser cuire quelques minutes. Astuce: Remuez régulièrement pour une cuisson uniforme.",
+      "Ajouter la viande hachée, assaisonner avec le sel, le poivre et le paprika fumé, puis laisser cuire en mélangeant régulièrement jusqu'à ce que les légumes soient fondants et que la Astuce: Assurez-vous que la viande est bien cuite.",
+      "Ajouter le concentré de tomate et poursuivre la cuisson quelques minutes. Astuce: Mélangez bien pour intégrer le concentré de tomate.",
+      "Hors du feu, incorporer le fromage Loïc et mélanger jusqu'à obtenir une farce bien crémeuse. Astuce: Le fromage doit être bien fondu et intégré.",
+      "Sortir la plaque du four, répartir la farce sur toute la surface des pommes de terre, puis rouler délicatement l'ensemble sur lui-même afin de former un joli roulé. Astuce: Utilisez le papier cuisson pour vous aider à rouler.",
+      "Servir bien chaud. Astuce: Accompagnez d'une salade verte pour un repas complet."
+    ],
+    "notes": "Ce plat est idéal pour un repas convivial en famille ou entre amis.\nImportée de WeChef.",
+    "tags": {
+      "meats": [
+        "Bœuf"
+      ]
+    }
+  },
+  {
+    "id": "wc-poulet-mangue-et-coco",
+    "name": "Poulet mangue et coco",
+    "servings": 4,
+    "category": "Viande",
+    "prepTime": 45,
+    "ingredients": [
+      {
+        "name": "hauts de cuisse de poulet",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "mangue bien mûre",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "persil frais",
+        "qty": 1,
+        "unit": "pincée"
+      },
+      {
+        "name": "ail",
+        "qty": 2,
+        "unit": "gousse"
+      },
+      {
+        "name": "gingembre frais",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "citron vert",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "paprika fumé",
+        "qty": 2,
+        "unit": "c. à c."
+      },
+      {
+        "name": "sauce soja",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "huile de sésame",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "sel",
+        "qty": 0.5,
+        "unit": "c. à c."
+      },
+      {
+        "name": "oignon",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "tomate",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "riz jasmin",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "curcuma",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "lait de coco",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "bouillon de poulet",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "persil frais",
+        "qty": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "15 min 30 min Moyen 4",
+      "Mixer la mangue avec le persil, l'ail, le gingembre, le jus de citron vert, 1 c. à café de paprika fumé, la sauce soja, l'huile de sésame et le sel jusqu'à obtenir une marinade lisse.",
+      "Enrober les hauts de cuisse de poulet avec la marinade et laisser mariner au réfrigérateur pendant au moins 30 minutes.",
+      "Rincer soigneusement le riz jasmin à l'eau froide jusqu'à ce que l'eau soit presque claire, puis bien l'égoutter.",
+      "Faire chauffer l'huile d'olive dans une grande poêle et saisir les hauts de cuisse de poulet quelques minutes de chaque côté pour bien les colorer, puis les retirer.",
+      "Dans la même poêle, faire revenir l'oignon émincé et la tomate coupée en dés, puis ajouter le riz, le curcuma et 1 c. à café de paprika fumé. Mélanger quelques instants.",
+      "Verser le lait de coco et le bouillon de poulet. Porter à frémissement, couvrir et laisser cuire environ 10 minutes à feu doux.",
+      "À mi-cuisson, remettre les hauts de cuisse dans la poêle, couvrir à nouveau et poursuivre la cuisson jusqu'à ce que le riz ait absorbé tout le liquide et que le poulet soit parfaitement cuit.",
+      "Parsemer de persil frais avant de servir."
+    ],
+    "notes": "Un plat délicieux et parfumé, parfait pour un dîner en famille.\nImportée de WeChef."
+  },
+  {
+    "id": "wc-poulet-coco",
+    "name": "Poulet coco",
+    "servings": 4,
+    "category": "Viande",
+    "prepTime": 50,
+    "ingredients": [
+      {
+        "name": "hauts de cuisse de poulet",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 2,
+        "unit": "c. à s."
+      },
+      {
+        "name": "citron vert",
+        "qty": 0.5,
+        "unit": ""
+      },
+      {
+        "name": "sel",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "poivre",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "paprika",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "piment",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "citronnelle",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "oignon",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "ail",
+        "qty": 3,
+        "unit": "gousse"
+      },
+      {
+        "name": "poivron rouge",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "tomates cerises",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "lait de coco",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "eau",
+        "qty": 50,
+        "unit": "ml",
+        "placard": true
+      },
+      {
+        "name": "concentré de tomate",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "brocolini",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "riz basmati",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "15 min 35 min Moyen 4",
+      "Dans un bol, mélange les hauts de cuisse avec l'huile d'olive, le jus de citron vert, le sel, le poivre, le paprika et le piment puis laisse mariner. Astuce: Laisser mariner au moins 10 minutes pour plus de saveur.",
+      "Dans une grande poêle chaude, fais revenir la citronnelle écrasée dans un filet d'huile d'olive pour libérer les arômes, ajoute les hauts de cuisse et fais-les bien dorer des deux côtés puis réserve-les. Astuce: Assurez-vous que la poêle est bien chaude pour bien dorer le poulet.",
+      "Dans la même poêle, fais revenir l'oignon émincé avec l'ail râpé, ajoute le poivron coupé et les tomates cerises puis laisse cuire jusqu'à ce que les légumes soient fondants. Astuce: Remuez régulièrement pour éviter que les légumes ne brûlent.",
+      "Verse le lait de coco avec un petit fond d'eau, ajoute le concentré de tomate et le paprika puis mélange bien. Astuce: Assurez-vous que le mélange est homogène.",
+      "Ajoute les brocolinis en fin de cuisson, couvre et laisse cuire quelques minutes jusqu'à ce qu'ils soient tendres. Astuce: Ne pas trop cuire les brocolinis pour qu'ils restent croquants.",
+      "Remets les hauts de cuisse dans la sauce pour les enrober et terminer la cuisson. Astuce: Assurez-vous que le poulet est bien enrobé de sauce.",
+      "Sers bien chaud avec du riz basmati. Astuce: Accompagnez de coriandre fraîche pour plus de saveur."
+    ],
+    "notes": "Ce plat est idéal pour un dîner en famille ou entre amis.\nImportée de WeChef."
+  },
+  {
+    "id": "wc-poireaux-farcis-boulette",
+    "name": "Poireaux farcis boulette",
+    "servings": 4,
+    "category": "Viande",
+    "prepTime": 60,
+    "ingredients": [
+      {
+        "name": "viande hachée",
+        "qty": 350,
+        "unit": "g"
+      },
+      {
+        "name": "poireaux",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "oeuf",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "sel",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "poivre",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "mozzarella râpée",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "cébette",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "concentré de tomate",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 1,
+        "unit": "c. à s."
+      }
+    ],
+    "steps": [
+      "35 min 25 min Moyen 4",
+      "Couper les poireaux en deux dans la longueur et faire cuire à la vapeur pendant 15 minutes.",
+      "Préparer la farce en mélangeant la viande hachée, 100g de mozzarella, le sel, le poivre, le concentré de tomate et l'œuf.",
+      "Former des boulettes avec la farce préparée.",
+      "Étaler des lanières de poireau, y déposer une boulette de viande et les envelopper.",
+      "Placer les poireaux farcis dans un plat, arroser d'un filet d'huile d'olive, recouvrir de mozzarella râpée.",
+      "Cuire au four à 180 degrés pendant environ 25 minutes."
+    ],
+    "notes": "Une recette parfaite pour la transition entre l'hiver et le printemps.\nImportée de WeChef.",
+    "tags": {
+      "meats": [
+        "Bœuf"
+      ],
+      "starches": []
+    }
+  },
+  {
+    "id": "wc-pates-turques-a-la-viande-hachee-et-sauce-au-yaour",
+    "name": "Pâtes turques à la viande hachée et sauce au yaourt",
+    "servings": 4,
+    "category": "Viande",
+    "prepTime": 35,
+    "ingredients": [
+      {
+        "name": "pâtes courtes",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "viande hachée",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "ail",
+        "qty": 2,
+        "unit": "gousse"
+      },
+      {
+        "name": "concentré de poivron",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "paprika",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "sel",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "poivre",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "yaourt grec",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "citron",
+        "qty": 0.5,
+        "unit": ""
+      },
+      {
+        "name": "ail",
+        "qty": 1,
+        "unit": "gousse"
+      },
+      {
+        "name": "beurre",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "name": "paprika fumé",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "tomates cerises",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "persil frais",
+        "qty": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "15 min 20 min Moyen 4",
+      "Dans une poêle, faire revenir l'oignon émincé dans un filet d'huile d'olive, puis ajouter la viande hachée.",
+      "Ajouter l'ail râpé, le paprika, le sel, le poivre et le concentré de poivron. Bien mélanger et poursuivre la cuisson jusqu'à ce que la viande soit bien cuite.",
+      "Faire cuire les pâtes courtes dans une casserole d'eau bouillante salée.",
+      "Préparer la sauce en mélangeant le yaourt avec le jus de citron, l'ail râpé, le sel et le poivre.",
+      "Dans une autre poêle, faire fondre le beurre avec le paprika fumé.",
+      "Pour le dressage, déposer les pâtes dans une assiette, ajouter généreusement la sauce au yaourt, puis la viande hachée. Terminer avec quelques tomates cerises coupées, du persil frais et le beurre au paprika fumé. Astuce: Régalez-vous !"
+    ],
+    "notes": "Un plat turc traditionnel qui est facile à préparer et délicieux.\nImportée de WeChef.",
+    "tags": {
+      "meats": [
+        "Bœuf"
+      ]
+    }
+  },
+  {
+    "id": "wc-gratin-ultra-fondant-aux-crevettes",
+    "name": "Gratin ultra fondant aux crevettes",
+    "servings": 4,
+    "category": "Poisson",
+    "prepTime": 40,
+    "ingredients": [
+      {
+        "name": "pommes de terre",
+        "qty": 6,
+        "unit": ""
+      },
+      {
+        "name": "crevettes",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "oignon",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "ail",
+        "qty": 1,
+        "unit": "gousse"
+      },
+      {
+        "name": "beurre",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "crème liquide",
+        "qty": 20,
+        "unit": "cl"
+      },
+      {
+        "name": "crème épaisse",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "double concentré de tomate",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "épinards",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "mozzarella",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "paprika",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "gingembre",
+        "qty": 1,
+        "unit": "c. à s."
+      },
+      {
+        "name": "ail en poudre",
+        "qty": 1,
+        "unit": "c. à c."
+      },
+      {
+        "name": "sel",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "poivre",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "20 min 20 min Moyen 4",
+      "Écrasez les pommes de terre précuites à la vapeur avec du beurre, du sel, du poivre et un peu de mozzarella. Réservez. Astuce: Assurez-vous que les pommes de terre sont bien écrasées pour une texture lisse.",
+      "Dans une poêle, faites revenir du beurre avec l'oignon et l'ail. Ajoutez les crevettes avec les épices et le concentré de tomate. Laissez cuire jusqu'à coloration. Astuce: Ne faites pas trop cuire les crevettes pour qu'elles restent tendres.",
+      "Versez la crème liquide avec la crème épaisse et les épinards. Laissez légèrement réduire en gardant une sauce encore fluide. Astuce: Ne réduisez pas trop la sauce pour qu'elle reste crémeuse.",
+      "Dans un plat, étalez l'écrasé de pommes de terre, ajoutez les crevettes avec leur sauce, terminez avec de la mozzarella. Enfournez à 180°C pendant 5 à 10 minutes jusqu'à ce que ce soit bien gratiné. Astuce: Laissez le gratin refroidir légèrement avant de servir."
+    ],
+    "notes": "Vous pouvez remplacer les crevettes par du poulet ou du saumon selon vos préférences.\nImportée de WeChef."
   }
 ]

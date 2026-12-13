@@ -5,7 +5,7 @@ const n = s => String(s || "").toLowerCase().replace(/œ/g, "oe").normalize("NFD
 const has = (text, words) => words.some(w => new RegExp("(^|[^a-z])" + n(w) + "(s|x)?([^a-z]|$)").test(text));
 
 const MEATS = [
-  ["Bœuf", ["boeuf", "steak", "bavette", "entrecote", "rumsteck", "boeuf hache"]],
+  ["Bœuf", ["boeuf", "steak", "bavette", "entrecote", "rumsteck", "boeuf hache", "viande hachee", "viande de boeuf"]],
   ["Veau", ["veau"]],
   ["Porc", ["porc", "lardon", "jambon", "bacon", "chorizo", "saucisse", "echine", "filet mignon", "pancetta", "guanciale", "andouillette", "rillette"]],
   ["Poulet", ["poulet", "volaille", "pilon", "aiguillette de poulet"]],
@@ -21,7 +21,7 @@ const STARCHES = [
   ["Gnocchis", ["gnocchi"]],
   ["Nouilles", ["nouille", "udon", "soba", "ramen", "vermicelle"]],
   ["Semoule", ["semoule", "couscous"]],
-  ["Pommes de terre", ["pomme de terre", "grenaille", "puree", "frite"]],
+  ["Pommes de terre", ["pomme de terre", "pommes de terre", "grenaille", "puree", "frite"]],
   ["Patate douce", ["patate douce"]],
   ["Quinoa", ["quinoa"]],
   ["Boulgour", ["boulgour", "boulghour"]],
@@ -56,7 +56,7 @@ function computeTags(r) {
   const names = (r.ingredients || []).map(i => " " + n(i.name) + " ");
   const all = names.join("|");
   let starches = matchAll(all, STARCHES);
-  if (starches.includes("Patate douce")) starches = starches.filter(s => s !== "Pommes de terre" || names.some(x => has(x, ["pomme de terre", "grenaille"])));
+  if (starches.includes("Patate douce")) starches = starches.filter(s => s !== "Pommes de terre" || names.some(x => has(x, ["pomme de terre", "pommes de terre", "grenaille"])));
   if (names.every(x => !has(x, ["pain", "baguette", "tortilla", "wrap", "pita", "bun", "naan", "fajita"]) || has(x, ["pain d'epice", "chapelure"]))) starches = starches.filter(s => s !== "Pain");
   let meats = matchAll(all, MEATS);
   if (n(r.category) === "dessert") meats = ["Dessert"];
