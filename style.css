@@ -115,3 +115,7 @@ details[open]>summary{margin-bottom:6px}
   .item.done .name{text-decoration:none;color:#000}
   .aisle{break-inside:avoid}
 }
+
+.qtyR{font-weight:700;white-space:nowrap;text-align:right;font-size:15px}
+.item.done .qtyR{color:var(--muted);text-decoration:line-through}
+@media print{.qtyR{color:#000}}

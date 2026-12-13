@@ -111,40 +111,54 @@ $$("nav.tabs button").forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
 function planRecipes(){
   return (state.plan.items||[]).map(it=>({it,r:state.recipes.find(r=>r.id===it.rid)})).filter(x=>x.r);
 }
+// Ingrédients équivalents ramenés à un même nom (ex. « gousse d'ail » → ail, unité gousse).
+function canonIng(ing){
+  let name=ing.name.trim(),unit=ing.unit||"";
+  const m=name.match(/^gousses?\s+d['’ ]\s*ail\b(.*)$/i);
+  if(m&&(!unit||unit==="pièce")){name="ail"+m[1];unit="gousse"}
+  return {name,unit};
+}
+const cap=s=>s?s.charAt(0).toUpperCase()+s.slice(1):s;
 function buildList(){
   const map=new Map();
   for(const {it,r} of planRecipes()){
     const factor=(it.servings||state.settings.people)/(r.servings||state.settings.people||1);
     for(const ing of (r.ingredients||[])){
       if(!ing.name)continue;
-      const unit=ing.unit||"";
+      const {name,unit}=canonIng(ing);
       let qty=(ing.qty===null||ing.qty===""||ing.qty===undefined)?null:Number(ing.qty)*factor;
       let fam=unit;
       if(MASS[unit]){if(qty!==null)qty*=MASS[unit];fam="g"}else if(VOL[unit]){if(qty!==null)qty*=VOL[unit];fam="ml"}
-      const key=keyName(ing.name)+"__"+keyName(fam||"u");
-      let e=map.get(key);
-      const aisle=AISLES.includes(ing.aisle)?ing.aisle:guessAisle(ing.name);
+      const key=keyName(name);
+      const aisle=AISLES.includes(ing.aisle)?ing.aisle:guessAisle(name);
       const pl=ing.placard===true||(ing.placard===undefined&&aisle==="Condiments & épices");
-      if(!e){e={key,name:ing.name.trim(),fam,qty:0,hasQty:false,noQty:false,aisle,placard:pl};map.set(key,e)}
+      let e=map.get(key);
+      if(!e){e={key,name:cap(name),parts:new Map(),noQty:false,aisle,placard:pl};map.set(key,e)}
       else e.placard=e.placard&&pl;
-      if(qty===null||isNaN(qty))e.noQty=true;else{e.qty+=qty;e.hasQty=true}
+      if(qty===null||isNaN(qty))e.noQty=true;else e.parts.set(fam,(e.parts.get(fam)||0)+qty);
     }
   }
   for(const x of (state.plan.extras||[])){
     const key="extra__"+x.id;
-    map.set(key,{key,name:x.name,fam:"",qty:0,hasQty:false,noQty:false,aisle:x.aisle||guessAisle(x.name),extra:x.id});
+    map.set(key,{key,name:cap(x.name),parts:new Map(),noQty:false,aisle:x.aisle||guessAisle(x.name),extra:x.id});
   }
   return [...map.values()];
 }
-function fmtQty(e){
-  if(!e.hasQty)return e.noQty?"selon besoin":"";
-  let q=e.qty,u=e.fam;
-  if(u==="g"){if(q>=1000){q=Math.round(q/10)/100;u="kg"}else q=q>=50?Math.round(q/5)*5:Math.round(q)}
-  else if(u==="ml"){if(q>=1000){q=Math.round(q/10)/100;u="l"}else if(q>=100){q=Math.round(q/10);u="cl"}else q=Math.round(q)}
-  else if(COUNTABLE.includes(u))q=Math.ceil(q*2-0.001)/2;
+const PLURAL={gousse:"gousses",sachet:"sachets",pincée:"pincées",tranche:"tranches",botte:"bottes",boîte:"boîtes",pot:"pots",paquet:"paquets",barquette:"barquettes",pièce:"pièces",filet:"filets"};
+function fmtPart(q,u,shop){
+  if(u==="g"){if(q>=1000){q=Math.round(q/10)/100;u="kg"}else q=q>=50?Math.round(q/5)*5:Math.max(1,Math.round(q))}
+  else if(u==="ml"){if(q>=1000){q=Math.round(q/10)/100;u="l"}else if(q>=100){q=Math.round(q/10);u="cl"}else q=Math.max(1,Math.round(q))}
+  else if(COUNTABLE.includes(u))q=shop?Math.ceil(q-0.001):Math.ceil(q*2-0.001)/2;
   else q=Math.round(q*10)/10;
+  if(q>1&&PLURAL[u])u=PLURAL[u];
   const s=String(q).replace(".",",");
-  return (u?`${s} ${u}`:s)+(e.noQty?" + selon besoin":"");
+  return u?`${s} ${u}`:s;
+}
+// e : entrée de liste (parts) ou ancienne forme {qty,fam,hasQty,noQty}
+function fmtQty(e){
+  const parts=e.parts?[...e.parts].map(([u,q])=>fmtPart(q,u,true)):(e.hasQty?[fmtPart(e.qty,e.fam)]:[]);
+  if(!parts.length)return e.noQty?"selon besoin":"";
+  return parts.join(" + ")+(e.noQty?" + selon besoin":"");
 }
 const clonePlan=()=>JSON.parse(JSON.stringify(state.plan));
 
@@ -372,20 +386,20 @@ function renderList(){
     h+=`<div class="aisle"><h3>${esc(a)} <span class="count">${g.length}</span></h3><div class="card items" style="padding:0">`;
     for(const e of g)h+=`<div class="item ${checked[e.key]?"done":""}">
         <button class="chk" data-chk="${esc(e.key)}" aria-label="Cocher">${checked[e.key]?ICON_CHECK:""}</button>
-        <div class="grow" data-chk="${esc(e.key)}" style="cursor:pointer"><div class="name">${esc(e.name)}</div><div class="qty">${esc(fmtQty(e))}</div></div>
+        <div class="grow row" data-chk="${esc(e.key)}" style="cursor:pointer;gap:8px"><div class="name grow">${esc(e.name)}</div><div class="qtyR">${esc(fmtQty(e))}</div></div>
         ${e.extra?`<button class="have" data-delx="${esc(e.extra)}">Suppr.</button>`:`<button class="have" data-have="${esc(e.key)}">J'ai</button>`}
       </div>`;
     h+=`</div></div>`;
   }
   if(placard.length){
     h+=`<div class="aisle"><h3>Placard (à vérifier) <span class="count">${placard.length}</span></h3><div class="card items" style="padding:0;opacity:.85">`;
-    for(const e of placard)h+=`<div class="item"><div class="grow"><div class="name">${esc(e.name)}</div><div class="qty">${esc(fmtQty(e))}</div></div><button class="have" data-have="${esc(e.key)}">J'ai</button></div>`;
+    for(const e of placard)h+=`<div class="item"><div class="grow row" style="gap:8px"><div class="name grow">${esc(e.name)}</div><div class="qtyR">${esc(fmtQty(e))}</div></div><button class="have" data-have="${esc(e.key)}">J'ai</button></div>`;
     h+=`</div><p class="sub" style="margin:6px 2px 0">Sel, huile, épices… : vérifie qu'il en reste. Coche « Inclure le placard » pour les mettre dans la liste.</p></div>`;
   }
   h+=extraForm();
   if(atHome.length){
     h+=`<div class="aisle"><h3>Déjà à la maison <span class="count">${atHome.length}</span></h3><div class="card items" style="padding:0">`;
-    for(const e of atHome)h+=`<div class="item done"><div class="grow"><div class="name">${esc(e.name)}</div><div class="qty">${esc(fmtQty(e))}</div></div><button class="have" data-unhave="${esc(e.key)}">Remettre</button></div>`;
+    for(const e of atHome)h+=`<div class="item done"><div class="grow row" style="gap:8px"><div class="name grow">${esc(e.name)}</div><div class="qtyR">${esc(fmtQty(e))}</div></div><button class="have" data-unhave="${esc(e.key)}">Remettre</button></div>`;
     h+=`</div></div>`;
   }
   h+=`<div class="row" style="margin-top:18px;gap:8px"><button class="btn ghost small grow" id="uncheck">Tout décocher</button><button class="btn ghost small grow" id="clear-plan">Vider le menu</button></div>`;
@@ -427,7 +441,7 @@ async function keepList(){
   const checked=state.plan.checked||{};
   const all=listForExport().filter(e=>!checked[e.key]);
   if(!all.length){toast("Tout est déjà coché");return}
-  const txt=AISLES.flatMap(a=>all.filter(e=>e.aisle===a)).map(e=>`${e.name}${fmtQty(e)&&fmtQty(e)!=="selon besoin"?" ("+fmtQty(e)+")":""}`).join("\n");
+  const txt=AISLES.flatMap(a=>all.filter(e=>e.aisle===a)).map(e=>`${e.name}${fmtQty(e)?" : "+fmtQty(e):""}`).join("\n");
   try{
     if(navigator.share){await navigator.share({title:"Courses",text:txt});return}
     await navigator.clipboard.writeText(txt);toast("Liste copiée : colle-la dans une note Keep");
