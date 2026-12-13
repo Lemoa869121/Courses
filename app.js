@@ -1,4 +1,5 @@
-import { readRecipes, updateRecipes, checkToken, REPO } from "./github.js";
+import { readRecipes, updateRecipes, checkToken, updateFoyer, REPO } from "./github.js";
+import { mergeDoc, normDoc, sameDoc, stampPlan, stampKey, planSig, liveHistory } from "./sync.js";
 import { tagsOf, matchesFilters, filterOptions, drawRecipes, SEASONS } from "./menu-logic.js";
 import { extractItems, parseRecipeItems, parseRecipeText, itemsToText, cleanPastedText } from "./pdfimport.js";
 
@@ -81,7 +82,11 @@ async function loadRecipes(){
   mergeRecipes();renderAll();applyShareIfReady();
 }
 let lastLoad=Date.now();
-document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&Date.now()-lastLoad>20000){lastLoad=Date.now();loadRecipes()}});
+document.addEventListener("visibilitychange",()=>{
+  if(document.visibilityState!=="visible")return;
+  if(Date.now()-lastLoad>20000){lastLoad=Date.now();loadRecipes()}
+  if(Date.now()-lastSync>5000)syncNow();
+});
 
 /* ============ Stockage sur l'appareil ============ */
 const Local={
@@ -90,11 +95,43 @@ const Local={
 };
 state.settings={...state.settings,...Local.get("settings",{})};
 state.plan={...state.plan,...Local.get("plan",{})};
+state.history=Local.get("history",[]);
 const Store={
   setSettings(s){state.settings={...state.settings,...s};Local.put("settings",state.settings);renderAll()},
-  setPlan(p){state.plan=p;Local.put("plan",p);renderAll()},
-  patchPlanMap(field,key,val){state.plan={...state.plan,[field]:{...(state.plan[field]||{}),[key]:val}};Local.put("plan",state.plan);renderAll()}
+  setPlan(p){state.plan=stampPlan(p);Local.put("plan",state.plan);renderAll();scheduleSync()},
+  patchPlanMap(field,key,val){state.plan=stampKey(state.plan,field,key,val);Local.put("plan",state.plan);renderAll();scheduleSync()},
+  setHistory(h){state.history=h;Local.put("history",h);renderAll();scheduleSync()}
 };
+
+/* ============ Partage avec le foyer (menu, liste, avancement, menus enregistrés) ============ */
+// Avec une clé GitHub, tout est réuni dans foyer.json (branche « donnees ») et fusionné entre les téléphones.
+const localDoc=()=>normDoc({plan:state.plan,history:state.history,progress:Local.get("progress",{}),progressTs:Local.get("progressTs",{})});
+function applyDoc(doc){
+  if(sameDoc(doc,localDoc()))return false;
+  state.plan=doc.plan;state.history=doc.history;
+  Local.put("plan",doc.plan);Local.put("history",doc.history);Local.put("progress",doc.progress);Local.put("progressTs",doc.progressTs);
+  return true;
+}
+state.sync="";            // "", "ok", "erreur"
+let syncT=null,syncing=false,syncAgain=false,lastSync=0;
+function scheduleSync(delay=1200){if(!ghToken())return;clearTimeout(syncT);syncT=setTimeout(syncNow,delay)}
+async function syncNow(){
+  const token=ghToken();if(!token)return;
+  if(syncing){syncAgain=true;return}
+  syncing=true;syncAgain=false;clearTimeout(syncT);
+  try{
+    let merged=null;
+    await updateFoyer(token,remote=>{
+      merged=mergeDoc(remote||{},localDoc());
+      return remote&&sameDoc(merged,remote)?remote:merged;
+    },"Menu et liste du foyer");
+    state.sync="ok";state.syncError="";lastSync=Date.now();
+    if(merged&&applyDoc(merged))renderAll();else renderGitHub();
+  }catch(e){state.sync="erreur";state.syncError=e.message||"Erreur GitHub";renderGitHub()}
+  syncing=false;
+  if(syncAgain)scheduleSync(300);
+}
+setInterval(()=>{if(document.visibilityState==="visible"&&ghToken()&&Date.now()-lastSync>30000)syncNow()},10000);
 
 /* ============ Navigation ============ */
 let tab="menu";
@@ -216,7 +253,7 @@ function renderMenu(){
     <button class="btn block" id="draw" ${pool.length?"":"disabled"}><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>${items.length?"Nouveau tirage":"Tirer au hasard"}</button>
     <div class="sub">${pool.length?`parmi ${pool.length} recette${pool.length>1?"s":""}${pool.length<n?" filtrée"+(pool.length>1?"s":""):""}`:"Aucune recette ne correspond aux filtres"}</div></div>`;
   if(items.length){
-    h+=`<div class="row" style="margin:22px 2px 4px"><h2 class="grow">Menu</h2><button class="btn ghost small" id="share-plan">🔗 Partager</button></div>
+    h+=`<div class="row" style="margin:22px 2px 4px"><h2 class="grow">Menu</h2>${savedEntry()?`<button class="btn ghost small" id="save-plan" disabled>✓ Enregistré</button>`:`<button class="btn ghost small" id="save-plan">💾 Enregistrer</button>`}<button class="btn ghost small" id="share-plan">🔗 Partager</button></div>
       <div class="sub" style="margin:0 2px 10px">${state.plan.date?`${state.plan.shared?"Tirage partagé":"Tirage"} du ${esc(fmtDate(state.plan.date))}`:""}</div><div class="stack">`;
     items.forEach(({it,r},i)=>{
       const st=statusOf(r.id), t=tagsOf(r);
@@ -231,6 +268,8 @@ function renderMenu(){
     h+=`<div class="row" style="gap:8px"><button class="btn soft grow" id="plus-one">＋1 recette au hasard</button><button class="btn ghost grow" id="add-to-menu">Choisir…</button></div>
       </div><button class="btn block" style="margin-top:16px" onclick="setTab('list')">Voir la liste de courses →</button>`;
   }
+  const nh=liveHistory(state.history).length;
+  if(nh)h+=`<button class="btn soft block" style="margin-top:12px" id="open-history">📅 Menus enregistrés (${nh})</button>`;
   $("#menu-body").innerHTML=h;
   $("#menu-sub").textContent=items.length?`${items.length} recette${items.length>1?"s":""} au menu`:"Tire tes repas, ajuste les quantités, récupère ta liste.";
   // filtres
@@ -248,6 +287,8 @@ function renderMenu(){
   const add=$("#add-to-menu");if(add)add.onclick=openPicker;
   const po=$("#plus-one");if(po)po.onclick=plusOne;
   const sp=$("#share-plan");if(sp)sp.onclick=sharePlan;
+  const svp=$("#save-plan");if(svp)svp.onclick=savePlan;
+  const oh=$("#open-history");if(oh)oh.onclick=openHistory;
   $$("[data-sv]").forEach(b=>b.onclick=()=>{const p=clonePlan();const it=p.items[+b.dataset.sv];it.servings=Math.max(1,(it.servings||state.settings.people)+(+b.dataset.d));Store.setPlan(p)});
   $$("[data-swap]").forEach(b=>b.onclick=()=>swapOne(+b.dataset.swap));
   $$("[data-rm]").forEach(b=>b.onclick=()=>{const p=clonePlan();p.items.splice(+b.dataset.rm,1);Store.setPlan(p)});
@@ -276,6 +317,40 @@ function plusOne(){
   const {picks,relaxed}=drawRecipes(pool,cur.length+1,vary(),cur);
   const p=clonePlan();p.items.push({rid:picks[picks.length-1].id,servings:state.settings.people});Store.setPlan(p);
   if(relaxed&&vary().on)toast("Règles de variété assouplies pour cette recette");
+}
+
+/* ---- Menus enregistrés (partagés avec le foyer) ---- */
+const savedEntry=()=>{const sig=planSig(state.plan.items);return sig&&liveHistory(state.history).find(h=>planSig(h.items)===sig)};
+function savePlan(){
+  const items=planRecipes();if(!items.length)return;
+  const now=new Date().toISOString();
+  const entry={id:uid(),date:state.plan.date||now,savedAt:now,at:Date.now(),items:items.map(({it})=>({rid:it.rid,servings:it.servings||state.settings.people})),names:items.map(({r})=>r.name)};
+  Store.setHistory([entry,...state.history]);
+  toast(ghToken()?"Menu enregistré pour le foyer":"Menu enregistré sur ce téléphone");
+}
+function openHistory(){
+  const list=liveHistory(state.history);
+  if(!list.length){closeSheet();return}
+  openSheet(`<div class="row"><h2 class="grow">Menus enregistrés</h2><button class="icon-btn" id="hi-close">${ICON_X}</button></div>
+    <p class="sub">${ghToken()?"Partagés avec tout le foyer.":"Sur ce téléphone seulement (ajoute la clé GitHub dans Réglages pour les partager)."}</p>
+    <div class="stack" style="margin-top:10px">${list.map(h=>`<div class="card" style="padding:12px 14px">
+      <b>${esc(cap(fmtDate(h.date)))}</b> <span class="sub">· ${h.items.length} recette${h.items.length>1?"s":""}</span>
+      <div class="sub" style="margin-top:4px">${h.items.map((it,k)=>esc((state.recipes.find(r=>r.id===it.rid)||{}).name||(h.names||[])[k]||"Recette supprimée")).join(" · ")}</div>
+      <div class="row" style="gap:8px;margin-top:10px"><button class="btn small grow" data-hi-use="${esc(h.id)}">Reprendre ce menu</button><button class="btn ghost small" data-hi-del="${esc(h.id)}">Effacer</button></div>
+    </div>`).join("")}</div>`);
+  $("#hi-close").onclick=closeSheet;
+  $$("[data-hi-use]").forEach(b=>b.onclick=()=>{
+    const h=state.history.find(x=>x.id===b.dataset.hiUse);if(!h)return;
+    if(state.plan.items.length&&b.dataset.sure!=="1"){b.dataset.sure="1";b.textContent="Remplacer le menu actuel ?";return}
+    const known=h.items.filter(it=>state.recipes.some(r=>r.id===it.rid));
+    Store.setPlan({items:known.map(it=>({...it})),checked:{},have:{},extras:[],qty:{},date:new Date().toISOString()});
+    closeSheet();setTab("menu");toast("Menu repris");
+  });
+  $$("[data-hi-del]").forEach(b=>b.onclick=()=>{
+    if(b.dataset.sure!=="1"){b.dataset.sure="1";b.textContent="Sûr ?";return}
+    Store.setHistory(state.history.map(x=>x.id===b.dataset.hiDel?{id:x.id,date:x.date,deleted:true,at:Date.now()}:x));
+    openHistory();
+  });
 }
 
 /* ---- Partage du tirage par lien ---- */
@@ -488,7 +563,8 @@ function fmtOne(i,factor){
   if(MASS[unit]){q*=MASS[unit];fam="g"}else if(VOL[unit]){q*=VOL[unit];fam="ml"}
   return fmtQty({qty:q,fam,hasQty:true,noQty:false});
 }
-function saveProgress(rid,p){const all=progress();if(p)all[rid]=p;else delete all[rid];Local.put("progress",all)}
+function saveProgress(rid,p){const all=progress();if(p)all[rid]=p;else delete all[rid];Local.put("progress",all);
+  const ts=Local.get("progressTs",{});ts[rid]=Date.now();Local.put("progressTs",ts);scheduleSync()}
 function openRecipe(id){
   const r=state.recipes.find(x=>x.id===id);if(!r)return;
   const planIdx=state.plan.items.findIndex(i=>i.rid===id);
@@ -740,10 +816,13 @@ function renderGitHub(){
   const token=ghToken(),mine=Local.get("myrecipes",[]);
   const el=$("#gh-body");if(!el)return;
   if(token){
-    el.innerHTML=`<div class="sub">${state.ghError?`<b style="color:var(--accent)">${esc(state.ghError)}</b>`:`<b style="color:var(--green)">Connecté</b> : les recettes ajoutées ou modifiées sont enregistrées dans le dépôt ${esc(REPO)} et visibles par tout le foyer.`}</div>
+    el.innerHTML=`<div class="sub">${state.ghError?`<b style="color:var(--accent)">${esc(state.ghError)}</b>`:`<b style="color:var(--green)">Connecté</b> : les recettes, le menu, la liste de courses et les menus enregistrés sont partagés avec tout le foyer (dépôt ${esc(REPO)}).`}</div>
+      <div class="sub" style="margin-top:6px">${state.sync==="erreur"?`<b style="color:var(--accent)">Partage du menu en échec : ${esc(state.syncError)}</b>`:state.sync==="ok"?`Menu et liste à jour (${new Date(lastSync).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})})`:"Menu et liste : synchronisation…"}</div>
+      <button class="btn ghost small" id="gh-sync" style="margin-top:10px">Mettre à jour maintenant</button>
       ${mine.length?`<button class="btn block" id="gh-upload" style="margin-top:10px">Envoyer ${mine.length} recette${mine.length>1?"s":""} du téléphone sur GitHub</button>`:""}
       <button class="btn ghost small" id="gh-remove" style="margin-top:10px">Retirer la clé de ce téléphone</button>`;
-    $("#gh-remove").onclick=()=>{Local.put("ghtoken","");loadRecipes();toast("Clé retirée")};
+    $("#gh-remove").onclick=()=>{Local.put("ghtoken","");state.sync="";loadRecipes();toast("Clé retirée")};
+    $("#gh-sync").onclick=()=>{syncNow();loadRecipes()};
     const up=$("#gh-upload");if(up)up.onclick=uploadLocal;
   }else{
     el.innerHTML=`<div class="sub">Sans clé, les recettes que tu ajoutes restent sur ce téléphone. Colle ici ta clé GitHub (elle commence par <code>github_pat_</code>) pour les partager avec le foyer.</div>
@@ -756,6 +835,7 @@ function renderGitHub(){
       try{await checkToken(t)}catch(e){b.disabled=false;b.textContent="Connecter";toast(e.message||"Clé refusée");return}
       Local.put("ghtoken",t);toast("Clé GitHub enregistrée");
       await loadRecipes();
+      syncNow();
       if(Local.get("myrecipes",[]).length)uploadLocal();
     };
   }
@@ -783,3 +863,4 @@ readShareHash();
 setTab("menu");
 renderAll();
 loadRecipes();
+syncNow();

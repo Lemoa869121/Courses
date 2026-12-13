@@ -5,6 +5,9 @@
 export const REPO = "Lemoa869121/Courses";
 const FILE = "recipes.json";
 const API = `https://api.github.com/repos/${REPO}/contents/${FILE}`;
+// Menu, liste et menus enregistrés du foyer : sur une branche à part, pour ne pas republier le site à chaque case cochée.
+export const DATA_BRANCH = "donnees";
+const DATA_API = `https://api.github.com/repos/${REPO}/contents/foyer.json`;
 
 function b64encode(str) {
   const bytes = new TextEncoder().encode(str);
@@ -24,12 +27,14 @@ export class GitHubError extends Error {
 async function call(token, url, opts = {}) {
   let res;
   try {
+    const { allow404, ...fetchOpts } = opts;
     res = await fetch(url, {
-      ...opts,
+      ...fetchOpts,
       cache: "no-store",
       headers: { "Accept": "application/vnd.github+json", "Authorization": `Bearer ${token}`, "X-GitHub-Api-Version": "2022-11-28", ...(opts.headers || {}) }
     });
   } catch (e) { throw new GitHubError("network", "Pas de connexion à GitHub"); }
+  if (res.status === 404 && opts.allow404) return null;
   if (res.status === 401) throw new GitHubError("auth", "Clé GitHub refusée (invalide ou expirée)");
   if (res.status === 403 || res.status === 404) throw new GitHubError("forbidden", "La clé n'a pas le droit d'écrire dans le dépôt " + REPO);
   if (res.status === 409 || res.status === 422) throw new GitHubError("conflict", "Le fichier a changé entre-temps");
@@ -55,6 +60,31 @@ export async function updateRecipes(token, change, message) {
       return next;
     } catch (e) {
       if (e.code !== "conflict" || attempt === 2) throw e;
+    }
+  }
+}
+
+// Lit le document du foyer (null s'il n'existe pas encore).
+export async function readFoyer(token) {
+  const data = await call(token, DATA_API + "?ref=" + DATA_BRANCH + "&t=" + Date.now(), { allow404: true });
+  if (!data) return { doc: null, sha: null };
+  let doc = null;
+  try { doc = JSON.parse(b64decode(data.content || "") || "null"); } catch (e) { doc = null; }
+  return { doc, sha: data.sha };
+}
+
+// Fusionne et enregistre le document du foyer. Réessaie si l'autre téléphone a écrit en même temps.
+export async function updateFoyer(token, change, message) {
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const { doc, sha } = await readFoyer(token);
+    const next = change(doc);
+    if (next === doc) return doc;
+    const body = JSON.stringify({ message, content: b64encode(JSON.stringify(next) + "\n"), branch: DATA_BRANCH, ...(sha ? { sha } : {}) });
+    try {
+      await call(token, DATA_API, { method: "PUT", body, headers: { "Content-Type": "application/json" } });
+      return next;
+    } catch (e) {
+      if (e.code !== "conflict" || attempt === 3) throw e;
     }
   }
 }
