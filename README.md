@@ -2,7 +2,7 @@
 
 Générateur de menus et de listes de courses pour le foyer, façon Jow.
 
-- **Menu** : tirage au hasard (1 à 14 recettes) parmi les recettes filtrées, sans doublon ; 🔄 changer, ✕ retirer, « ＋1 recette », « Choisir… » ; portions par recette ; date du tirage.
+- **Menu** : tirage au hasard (1 à 20 recettes) parmi les recettes filtrées, sans doublon ; 🔄 changer, ✕ retirer, « ＋1 recette », « Choisir… » ; portions par recette ; date du tirage.
 - **Filtres** : temps (≤ 35 min), viande, féculent, saison, légume, recherche libre. Viande, féculent et légumes sont déduits des ingrédients ; la saison se règle dans la fiche (aucune = toute l'année). Les desserts ne sont tirés que si le filtre « Dessert » est choisi.
 - **Varier les repas** (activé par défaut) : au plus 1 soupe, 2 fois le même féculent, 2 fois le même légume (tomate et carotte exclues), même viande et minimum de recettes rapides réglables.
 - **Menus enregistrés** : « 💾 Enregistrer » garde le menu en cours ; « 📅 Menus enregistrés » les liste par date, avec « Reprendre ce menu » et « Effacer ». Partagés avec le foyer.

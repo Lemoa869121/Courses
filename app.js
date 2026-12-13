@@ -233,7 +233,7 @@ function renderMenu(){
   if(!n){$("#menu-body").innerHTML=`<div class="card empty"><h3>Aucune recette pour l'instant</h3>Ajoute tes recettes dans l'onglet Recettes.</div>`;$("#menu-sub").textContent="";return}
   const f=filters(), v=vary(), pool=drawPool(), opts=filterOptions(state.recipes);
   if(drawN===null)drawN=Math.min(5,Math.max(1,pool.length));
-  drawN=Math.max(1,Math.min(drawN,Math.max(1,pool.length),14));
+  drawN=Math.max(1,Math.min(drawN,Math.max(1,pool.length),20));
   const nActive=FILTER_GROUPS.reduce((s,[k])=>s+(f[k]||[]).length,0)+(f.q?1:0);
   let h=`<details class="card" id="filters-box" ${state.ui_filtersOpen?"open":""}><summary class="row" style="cursor:pointer;list-style:none"><b class="grow">Filtres${nActive?` <span class="tag" style="background:var(--accent-soft);color:var(--accent)">${nActive}</span>`:""}</b><span class="sub">${pool.length} recette${pool.length>1?"s":""} ▾</span></summary>`;
   for(const [k,label] of FILTER_GROUPS){
@@ -282,7 +282,7 @@ function renderMenu(){
   $$("[data-vk]").forEach(s=>s.onchange=()=>Store.setSettings({vary:{...vary(),[s.dataset.vk]:+s.value}}));
   // tirage
   $("#dn-minus").onclick=()=>{drawN=Math.max(1,drawN-1);renderMenu()};
-  $("#dn-plus").onclick=()=>{drawN=Math.min(Math.max(1,pool.length),14,drawN+1);renderMenu()};
+  $("#dn-plus").onclick=()=>{drawN=Math.min(Math.max(1,pool.length),20,drawN+1);renderMenu()};
   $("#draw").onclick=doDraw;
   const add=$("#add-to-menu");if(add)add.onclick=openPicker;
   const po=$("#plus-one");if(po)po.onclick=plusOne;
