@@ -160,6 +160,10 @@ function fmtQty(e){
   if(!parts.length)return e.noQty?"selon besoin":"";
   return parts.join(" + ")+(e.noQty?" + selon besoin":"");
 }
+// Quantité affichée dans la liste : celle modifiée à la main si elle existe, sinon la quantité calculée.
+const qtyText=e=>{const o=(state.plan.qty||{})[e.key];return typeof o==="string"&&o.trim()?o.trim():fmtQty(e)};
+const isEdited=e=>{const o=(state.plan.qty||{})[e.key];return typeof o==="string"&&!!o.trim()};
+const qtyBtn=e=>`<button class="qtyR${isEdited(e)?" edited":""}" data-q="${esc(e.key)}" title="Modifier la quantité">${esc(qtyText(e))||"＋ qté"}</button>`;
 const clonePlan=()=>JSON.parse(JSON.stringify(state.plan));
 
 /* ============ Rendu ============ */
@@ -386,20 +390,20 @@ function renderList(){
     h+=`<div class="aisle"><h3>${esc(a)} <span class="count">${g.length}</span></h3><div class="card items" style="padding:0">`;
     for(const e of g)h+=`<div class="item ${checked[e.key]?"done":""}">
         <button class="chk" data-chk="${esc(e.key)}" aria-label="Cocher">${checked[e.key]?ICON_CHECK:""}</button>
-        <div class="grow row" data-chk="${esc(e.key)}" style="cursor:pointer;gap:8px"><div class="name grow">${esc(e.name)}</div><div class="qtyR">${esc(fmtQty(e))}</div></div>
+        <div class="grow row" data-chk="${esc(e.key)}" style="cursor:pointer;gap:8px"><div class="name grow">${esc(e.name)}</div>${qtyBtn(e)}</div>
         ${e.extra?`<button class="have" data-delx="${esc(e.extra)}">Suppr.</button>`:`<button class="have" data-have="${esc(e.key)}">J'ai</button>`}
       </div>`;
     h+=`</div></div>`;
   }
   if(placard.length){
     h+=`<div class="aisle"><h3>Placard (à vérifier) <span class="count">${placard.length}</span></h3><div class="card items" style="padding:0;opacity:.85">`;
-    for(const e of placard)h+=`<div class="item"><div class="grow row" style="gap:8px"><div class="name grow">${esc(e.name)}</div><div class="qtyR">${esc(fmtQty(e))}</div></div><button class="have" data-have="${esc(e.key)}">J'ai</button></div>`;
+    for(const e of placard)h+=`<div class="item"><div class="grow row" style="gap:8px"><div class="name grow">${esc(e.name)}</div>${qtyBtn(e)}</div><button class="have" data-have="${esc(e.key)}">J'ai</button></div>`;
     h+=`</div><p class="sub" style="margin:6px 2px 0">Sel, huile, épices… : vérifie qu'il en reste. Coche « Inclure le placard » pour les mettre dans la liste.</p></div>`;
   }
   h+=extraForm();
   if(atHome.length){
     h+=`<div class="aisle"><h3>Déjà à la maison <span class="count">${atHome.length}</span></h3><div class="card items" style="padding:0">`;
-    for(const e of atHome)h+=`<div class="item done"><div class="grow row" style="gap:8px"><div class="name grow">${esc(e.name)}</div><div class="qtyR">${esc(fmtQty(e))}</div></div><button class="have" data-unhave="${esc(e.key)}">Remettre</button></div>`;
+    for(const e of atHome)h+=`<div class="item done"><div class="grow row" style="gap:8px"><div class="name grow">${esc(e.name)}</div>${qtyBtn(e)}</div><button class="have" data-unhave="${esc(e.key)}">Remettre</button></div>`;
     h+=`</div></div>`;
   }
   h+=`<div class="row" style="margin-top:18px;gap:8px"><button class="btn ghost small grow" id="uncheck">Tout décocher</button><button class="btn ghost small grow" id="clear-plan">Vider le menu</button></div>`;
@@ -408,6 +412,7 @@ function renderList(){
   $$("[data-have]").forEach(b=>b.onclick=()=>{Store.patchPlanMap("have",b.dataset.have,true);toast("Rangé dans « Déjà à la maison »")});
   $$("[data-unhave]").forEach(b=>b.onclick=()=>Store.patchPlanMap("have",b.dataset.unhave,false));
   $$("[data-delx]").forEach(b=>b.onclick=()=>{const p=clonePlan();p.extras=(p.extras||[]).filter(x=>x.id!==b.dataset.delx);Store.setPlan(p)});
+  $$("[data-q]").forEach(b=>b.onclick=ev=>{ev.stopPropagation();editQty(b.dataset.q)});
   $("#show-pl").onchange=e=>Store.setSettings({showPlacard:e.target.checked});
   $("#print-list").onclick=()=>window.print();
   $("#keep-list").onclick=keepList;
@@ -417,6 +422,20 @@ function renderList(){
     confirmClear=false;Store.setPlan({items:[],checked:{},have:{},extras:[]});
   };
   bindExtra();
+}
+function editQty(key){
+  const e=buildList().find(x=>x.key===key);if(!e)return;
+  const calc=fmtQty(e),cur=isEdited(e)?qtyText(e):calc;
+  openSheet(`<div class="row"><h2 class="grow">${esc(e.name)}</h2><button class="icon-btn" id="q-close">${ICON_X}</button></div>
+    <label class="f">Quantité à acheter</label>
+    <form id="q-form" class="row" style="gap:8px"><input type="text" id="q-val" class="grow" value="${esc(cur)}" placeholder="ex. 500 g, 2 paquets, 1 botte" autocomplete="off"><button class="btn">OK</button></form>
+    ${calc?`<p class="sub" style="margin-top:10px">Quantité calculée d'après les recettes : <b>${esc(calc)}</b></p>`:""}
+    ${isEdited(e)?`<button class="btn ghost block" id="q-reset" style="margin-top:6px">Revenir à la quantité calculée</button>`:""}`);
+  const inp=$("#q-val");setTimeout(()=>{inp.focus();inp.select()},300);
+  $("#q-close").onclick=closeSheet;
+  $("#q-form").onsubmit=ev=>{ev.preventDefault();const v=inp.value.trim();
+    Store.patchPlanMap("qty",key,v&&v!==calc?v:"");closeSheet();};
+  const r=$("#q-reset");if(r)r.onclick=()=>{Store.patchPlanMap("qty",key,"");closeSheet()};
 }
 function extraForm(){return `<div class="aisle"><h3>Ajouter un article</h3><form class="row" id="extra-form"><input type="text" id="extra-name" placeholder="Ex. : papier toilette" class="grow"><button class="btn small">Ajouter</button></form></div>`}
 function bindExtra(){
@@ -432,7 +451,7 @@ $("#copy-list").onclick=async()=>{
   const all=listForExport();
   if(!all.length){toast("La liste est vide");return}
   let txt="Liste de courses\n";
-  for(const a of AISLES){const g=all.filter(e=>e.aisle===a);if(!g.length)continue;txt+=`\n${a}\n`+g.map(e=>`- ${e.name}${fmtQty(e)?" : "+fmtQty(e):""}`).join("\n")+"\n"}
+  for(const a of AISLES){const g=all.filter(e=>e.aisle===a);if(!g.length)continue;txt+=`\n${a}\n`+g.map(e=>`- ${e.name}${qtyText(e)?" : "+qtyText(e):""}`).join("\n")+"\n"}
   try{await navigator.clipboard.writeText(txt);toast("Liste copiée")}
   catch(e){openSheet(`<h2>Liste</h2><textarea style="min-height:300px">${esc(txt)}</textarea>`)}
 };
@@ -441,7 +460,7 @@ async function keepList(){
   const checked=state.plan.checked||{};
   const all=listForExport().filter(e=>!checked[e.key]);
   if(!all.length){toast("Tout est déjà coché");return}
-  const txt=AISLES.flatMap(a=>all.filter(e=>e.aisle===a)).map(e=>`${e.name}${fmtQty(e)?" : "+fmtQty(e):""}`).join("\n");
+  const txt=AISLES.flatMap(a=>all.filter(e=>e.aisle===a)).map(e=>`${e.name}${qtyText(e)?" : "+qtyText(e):""}`).join("\n");
   try{
     if(navigator.share){await navigator.share({title:"Courses",text:txt});return}
     await navigator.clipboard.writeText(txt);toast("Liste copiée : colle-la dans une note Keep");
