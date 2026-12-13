@@ -48,3 +48,7 @@ Les recettes ajoutées depuis l'appli sont enregistrées dans `recipes.json` via
 
 
 Le menu, la liste et les réglages sont enregistrés dans le navigateur de chaque appareil (pas de compte, pas de serveur). Ils ne sont pas partagés entre téléphones.
+
+## Import automatique
+
+`node tools/import-recipes.mjs <dossier>` lit les PDF et photos d’\un dossier, ignore ceux déjà traités (`tools/import-log.json`) et les recettes déjà au carnet, et prépare `tools/import-draft.json`. Après relecture : `node tools/import-recipes.mjs --write`.
