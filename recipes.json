@@ -12536,5 +12536,89 @@
       "Mixer la soupe jusqu'à obtenir une texture lisse. Servir avec un filet d'huile d'olive, des herbes et des flocons de piment fumé. Astuce: Assurez-vous que la soupe est bien chaude avant de servir."
     ],
     "notes": "Un plat parfait pour les soirées fraîches, à déguster en famille.\nImportée de Soupe-reconfortante-et-briques-au-poulet-et-Boursin.pdf."
+  },
+  {
+    "id": "local-mxoacx1wehube2",
+    "name": "Soupe de mini raviolis",
+    "servings": 3,
+    "category": "",
+    "prepTime": 20,
+    "ingredients": [
+      {
+        "name": "échalotes",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "carottes",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "céleri",
+        "qty": null,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "ail",
+        "qty": 1,
+        "unit": "gousse",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "concentré de tomate",
+        "qty": 1,
+        "unit": "c. à s.",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "pesto rosso",
+        "qty": 2,
+        "unit": "c. à s.",
+        "aisle": "Autres"
+      },
+      {
+        "name": "bouillon de légumes",
+        "qty": 800,
+        "unit": "ml",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "mini-raviolis frais",
+        "qty": 300,
+        "unit": "g",
+        "aisle": "Autres"
+      },
+      {
+        "name": "parmesan",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Crèmerie & œufs"
+      },
+      {
+        "name": "huile d'olive",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "ciboulette",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      }
+    ],
+    "steps": [
+      "10 min 10 min Facile 3",
+      "Fais revenir l'échalote, les carottes et le céleri coupés en petits morceaux dans un filet d'huile d'olive.",
+      "Ajoute l'ail haché et le concentré de tomate, puis laisse revenir quelques instants.",
+      "Incorpore le pesto rosso, verse le bouillon et laisse mijoter 10 minutes.",
+      "Mixe légèrement le bouillon, puis ajoute les mini-raviolis et laisse cuire selon les indications du paquet. Astuce: Le mixage est optionnel mais donne une texture agréable.",
+      "Sers avec une généreuse dose de parmesan, un filet d'huile d'olive et de la ciboulette. Astuce: Servir bien chaud pour plus de réconfort."
+    ],
+    "notes": "Une soupe toute simple, mais tellement gourmande !"
   }
 ]
