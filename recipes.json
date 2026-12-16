@@ -12620,5 +12620,102 @@
       "Sers avec une généreuse dose de parmesan, un filet d'huile d'olive et de la ciboulette. Astuce: Servir bien chaud pour plus de réconfort."
     ],
     "notes": "Une soupe toute simple, mais tellement gourmande !"
+  },
+  {
+    "id": "local-mxq5uwf6uvrpeu",
+    "name": "Boulettes crémeuses aux coquillettes et épinards",
+    "servings": 4,
+    "category": "",
+    "prepTime": 45,
+    "ingredients": [
+      {
+        "name": "viande hachée",
+        "qty": 500,
+        "unit": "g",
+        "aisle": "Boucherie & poisson"
+      },
+      {
+        "name": "chapelure",
+        "qty": 3,
+        "unit": "c. à s.",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "oignon râpé",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "sel",
+        "qty": 1,
+        "unit": "c. à c.",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "paprika",
+        "qty": 1,
+        "unit": "c. à c.",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "huile pour la cuisson",
+        "qty": 1,
+        "unit": "c. à s.",
+        "aisle": "Condiments & épices"
+      },
+      {
+        "name": "oignon coupé",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "tomates séchées, coupées finement",
+        "qty": 50,
+        "unit": "g",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "coquillettes",
+        "qty": 250,
+        "unit": "g",
+        "aisle": "Autres"
+      },
+      {
+        "name": "bouillon de poulet",
+        "qty": 500,
+        "unit": "ml",
+        "aisle": "Épicerie salée"
+      },
+      {
+        "name": "crème liquide",
+        "qty": 200,
+        "unit": "ml",
+        "aisle": "Crèmerie & œufs"
+      },
+      {
+        "name": "épinards frais",
+        "qty": 150,
+        "unit": "g",
+        "aisle": "Fruits & légumes"
+      },
+      {
+        "name": "parmesan râpé",
+        "qty": 40,
+        "unit": "g",
+        "aisle": "Crèmerie & œufs"
+      }
+    ],
+    "steps": [
+      "15 min 30 min Moyen 4",
+      "Mélangez la viande hachée, la chapelure, l'oignon râpé, le sel et le paprika, puis formez des boulettes.",
+      "Faites-les dorer dans une poêle avec un peu d'huile, puis réservez-les.",
+      "Dans la même poêle, faites revenir l'oignon coupé et les tomates séchées finement coupées.",
+      "Ajoutez les coquillettes, le bouillon et la crème, et laissez cuire jusqu'à ce que les pâtes soient tendres en remuant de temps en temps.",
+      "Ajoutez les épinards, puis les boulettes, couvrez et laissez encore quelques minutes pour que tout se mélange.",
+      "Servez avec du parmesan râpé."
+    ],
+    "notes": "Les quantités restent des estimations, dites-moi si vous voulez les ajuster."
   }
 ]
